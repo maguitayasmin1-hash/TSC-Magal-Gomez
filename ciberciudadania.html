@@ -1,0 +1,767 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Ciberciudadanía | Tecnología y Sociedad</title>
+
+  <meta name="description" content="Derechos y responsabilidades para participar en Internet de forma ética, segura y responsable.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <!-- ENLACE DE ACCESIBILIDAD -->
+  <a class="salto" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+
+    <div class="contenedor">
+
+      <div class="cabecera__fila">
+
+        <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+
+        <!-- HERRAMIENTAS DE ACCESIBILIDAD -->
+        <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+
+          <span class="herramientas__titulo">
+            Accesibilidad
+          </span>
+
+          <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">
+            A−
+          </button>
+
+          <button type="button" id="texto-normal" aria-label="Restablecer tamaño de letra">
+            A
+          </button>
+
+          <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">
+            A+
+          </button>
+
+          <button type="button" id="contraste" aria-pressed="false">
+            ◐ Contraste
+          </button>
+
+        </div>
+
+
+        <!-- MENÚ PARA DISPOSITIVOS PEQUEÑOS -->
+        <button
+          type="button"
+          class="menu-boton"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú de navegación"
+        >
+          ☰ Menú
+        </button>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN PRINCIPAL -->
+      <nav id="menu-principal" class="menu" aria-label="Navegación principal">
+
+        <ul>
+
+          <li>
+            <a href="index.html">Inicio</a>
+          </li>
+
+          <li>
+            <a href="sociedad.html">Sociedad</a>
+          </li>
+
+          <li>
+            <a href="competencias.html">Competencias</a>
+          </li>
+
+          <li>
+            <a href="ciberciudadania.html" aria-current="page">Ciberciudadanía</a>
+          </li>
+
+          <li>
+            <a href="informacion.html">Información</a>
+          </li>
+
+          <li>
+            <a href="proteccion.html">Protección</a>
+          </li>
+
+          <li>
+            <a href="ciberviolencia.html">Ciberviolencia</a>
+          </li>
+
+          <li>
+            <a href="conclusiones.html">Conclusiones</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+
+    <!-- PORTADA -->
+    <section class="portada" aria-labelledby="titulo-pagina">
+
+      <div class="contenedor portada__grid">
+
+        <div>
+
+          <p class="sobrelinea sobrelinea--clara">
+            04 · Participación en el mundo digital
+          </p>
+
+          <h1 id="titulo-pagina">
+            Ciber<em>ciudadanía</em>
+          </h1>
+
+          <p class="bajada">
+            Derechos y responsabilidades para participar en Internet
+            de forma ética, segura y responsable.
+          </p>
+
+          <div class="portada__acciones">
+
+            <a href="#que-es" class="boton boton--principal">
+              Comenzar a leer
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#propuesta" class="enlace-portada">
+              Conocer la propuesta
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+          <p class="portada__nota">
+            Magalí Gómez · 4.º año · Orientación Informática
+          </p>
+
+        </div>
+
+
+        <!-- BLOQUE COMPLEMENTARIO -->
+        <div class="portada__figura">
+
+          <p class="sobrelinea sobrelinea--clara">
+            Derechos · Acceso · Participación
+          </p>
+
+          <p style="font-family: var(--f-titulo); font-size: 1.8rem; line-height: 1.4;">
+            Internet también es un espacio para ejercer nuestra ciudadanía.
+          </p>
+
+          <p style="color: #CDD4DF; font-size: .9rem;">
+            Participar en el mundo digital implica conocer nuestros
+            derechos, respetar a los demás y asumir responsabilidades.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor contenido-principal">
+
+
+      <!-- ÍNDICE -->
+      <nav class="indice" aria-label="Secciones de esta página">
+
+        <div class="indice__titulo">
+
+          <span aria-hidden="true">☷</span>
+
+          <span>En esta página</span>
+
+        </div>
+
+        <ul>
+
+          <li>
+            <a href="#que-es">¿Qué es?</a>
+          </li>
+
+          <li>
+            <a href="#brecha">Brecha digital</a>
+          </li>
+
+          <li>
+            <a href="#estado">Herramientas del Estado</a>
+          </li>
+
+          <li>
+            <a href="#habilidades">Habilidades</a>
+          </li>
+
+          <li>
+            <a href="#propuesta">Ciudadanía Cerca</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- 01. QUÉ ES LA CIBERCIUDADANÍA -->
+      <section class="seccion" id="que-es" aria-labelledby="que-es-t">
+
+        <p class="sobrelinea">
+          01 · Conceptos fundamentales
+        </p>
+
+        <h2 id="que-es-t">
+          ¿Qué es la ciberciudadanía?
+        </h2>
+
+        <p>
+          La ciberciudadanía, también llamada ciudadanía digital,
+          es la comprensión de los aspectos sociales, culturales
+          y políticos relacionados con el uso de las TIC, junto
+          con el ejercicio de conductas éticas, legales, seguras
+          y responsables en Internet.
+        </p>
+
+        <p>
+          Un ciudadano digital debe poder acceder a las tecnologías,
+          desarrollar habilidades para utilizarlas, buscar información
+          de manera segura y participar en espacios digitales.
+        </p>
+
+
+        <h3>Áreas principales</h3>
+
+        <div class="tarjetas">
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">
+              01
+            </span>
+
+            <p class="sobrelinea">
+              Aprendizaje
+            </p>
+
+            <h3>Educación</h3>
+
+            <p>
+              Uso de las TIC para la alfabetización y el desarrollo
+              de competencias digitales.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">
+              02
+            </span>
+
+            <p class="sobrelinea">
+              Participación
+            </p>
+
+            <h3>Acceso y participación</h3>
+
+            <p>
+              Posibilidad de conectarse, acceder a información
+              y participar en actividades y decisiones mediante
+              medios digitales.
+            </p>
+
+          </article>
+
+        </div>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Idea principal</h3>
+
+            <p>
+              Ser ciudadano digital no significa solamente estar
+              conectado, sino participar de manera consciente,
+              responsable y respetuosa en los espacios digitales.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 02. BRECHA DIGITAL -->
+      <section class="seccion" id="brecha" aria-labelledby="brecha-t">
+
+        <p class="sobrelinea">
+          02 · Acceso e inclusión
+        </p>
+
+        <h2 id="brecha-t">
+          Brecha digital
+        </h2>
+
+        <p>
+          La brecha digital es la desigualdad entre personas
+          o comunidades en el acceso a dispositivos, conexión
+          a Internet y conocimientos necesarios para utilizar
+          las tecnologías. Puede relacionarse con factores
+          económicos, geográficos, educativos, generacionales
+          o de accesibilidad.
+        </p>
+
+
+        <h3>Educación y ciberciudadanía</h3>
+
+        <p>
+          La educación es fundamental porque permite aprender
+          a buscar información confiable, proteger los datos
+          personales, reconocer riesgos, comunicarse respetuosamente
+          y ejercer derechos y responsabilidades en Internet.
+        </p>
+
+
+        <h3>Personas mayores y participación digital</h3>
+
+        <p>
+          Algunas personas mayores pueden encontrar dificultades
+          para utilizar aplicaciones y trámites digitales por falta
+          de experiencia, capacitación, acceso o por diseños poco
+          accesibles. La alfabetización digital, el acompañamiento
+          y las interfaces sencillas ayudan a reducir estas barreras
+          y favorecen su autonomía.
+        </p>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Una sociedad más inclusiva</h3>
+
+            <p>
+              Para reducir la brecha digital no alcanza con ofrecer
+              dispositivos y conexión: también es necesario garantizar
+              formación, acompañamiento y herramientas accesibles.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 03. HERRAMIENTAS DEL ESTADO -->
+      <section class="seccion" id="estado" aria-labelledby="estado-t">
+
+        <p class="sobrelinea">
+          03 · Participación ciudadana
+        </p>
+
+        <h2 id="estado-t">
+          Herramientas del Estado argentino
+        </h2>
+
+        <p>
+          Existen plataformas digitales que permiten realizar
+          gestiones, acceder a documentación y participar en
+          diferentes procesos de la administración pública.
+        </p>
+
+
+        <div class="tarjetas">
+
+
+          <!-- MI ARGENTINA -->
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">
+              01
+            </span>
+
+            <p class="sobrelinea">
+              Identidad digital
+            </p>
+
+            <h3>Mi Argentina</h3>
+
+            <p>
+              Permite acceder desde una cuenta personal a servicios,
+              credenciales y documentación digital disponible.
+            </p>
+
+          </article>
+
+
+          <!-- TAD -->
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">
+              02
+            </span>
+
+            <p class="sobrelinea">
+              Gestión pública
+            </p>
+
+            <h3>Trámites a Distancia (TAD)</h3>
+
+            <p>
+              Plataforma para realizar determinados trámites ante
+              organismos públicos por Internet.
+            </p>
+
+          </article>
+
+
+          <!-- CONSULTA PÚBLICA -->
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">
+              03
+            </span>
+
+            <p class="sobrelinea">
+              Participación
+            </p>
+
+            <h3>Consulta Pública</h3>
+
+            <p>
+              Espacio para conocer y participar en procesos de
+              consulta sobre propuestas y políticas públicas
+              cuando están habilitados.
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- 04. HABILIDADES -->
+      <section class="seccion" id="habilidades" aria-labelledby="habilidades-t">
+
+        <p class="sobrelinea">
+          04 · Conocimientos y responsabilidades
+        </p>
+
+        <h2 id="habilidades-t">
+          Habilidades para ejercer la ciberciudadanía
+        </h2>
+
+        <p>
+          Para participar activamente en la sociedad digital
+          es necesario desarrollar habilidades que permitan
+          aprovechar las tecnologías y desenvolverse de manera
+          responsable.
+        </p>
+
+
+        <ul class="lista">
+
+          <li>
+            Buscar y evaluar información de manera crítica.
+          </li>
+
+          <li>
+            Proteger datos personales, cuentas y dispositivos.
+          </li>
+
+          <li>
+            Comunicarse con respeto y reconocer la diversidad.
+          </li>
+
+          <li>
+            Conocer derechos y responsabilidades en entornos digitales.
+          </li>
+
+          <li>
+            Participar, colaborar y resolver problemas utilizando
+            herramientas tecnológicas.
+          </li>
+
+        </ul>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Participar también es una responsabilidad</h3>
+
+            <p>
+              Nuestras acciones en Internet tienen consecuencias
+              sobre otras personas. Por eso, debemos actuar con
+              respeto, empatía y responsabilidad.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 05. PROPUESTA CIUDADANÍA CERCA -->
+      <section class="seccion" id="propuesta" aria-labelledby="propuesta-t">
+
+        <p class="sobrelinea">
+          05 · Aplicación práctica
+        </p>
+
+        <h2 id="propuesta-t">
+          Propuesta de aplicación: Ciudadanía Cerca
+        </h2>
+
+        <p>
+          Ciudadanía Cerca sería una aplicación que reuniría
+          información sobre trámites, servicios y oportunidades
+          de participación comunitaria. Permitiría consultar avisos
+          municipales, enviar propuestas, informar problemas del
+          barrio y recibir orientación para realizar trámites digitales.
+        </p>
+
+        <p>
+          Su diseño debería ser accesible, sencillo y seguro.
+        </p>
+
+
+        <!-- PRESENTACIÓN DE LA PROPUESTA -->
+        <div class="propuesta">
+
+          <div class="propuesta__contenido">
+
+            <p class="sobrelinea">
+              Una idea para la comunidad
+            </p>
+
+            <h3>
+              Una ciudadanía más cerca de todos.
+            </h3>
+
+            <p>
+              La tecnología puede convertirse en una herramienta
+              para mejorar la comunicación entre las personas
+              y las instituciones de su comunidad.
+            </p>
+
+          </div>
+
+
+          <div class="propuesta__caracteristicas">
+
+            <div>
+              <span aria-hidden="true">01</span>
+              <p>
+                <strong>Informarse</strong>
+                Consultar avisos y servicios municipales.
+              </p>
+            </div>
+
+            <div>
+              <span aria-hidden="true">02</span>
+              <p>
+                <strong>Participar</strong>
+                Enviar propuestas e ideas para la comunidad.
+              </p>
+            </div>
+
+            <div>
+              <span aria-hidden="true">03</span>
+              <p>
+                <strong>Colaborar</strong>
+                Informar problemas y necesidades del barrio.
+              </p>
+            </div>
+
+            <div>
+              <span aria-hidden="true">04</span>
+              <p>
+                <strong>Acceder</strong>
+                Recibir orientación para realizar trámites digitales.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- REFLEXIÓN -->
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Para reflexionar</h3>
+
+            <p>
+              El acceso a Internet es importante, pero ser ciudadano
+              digital también requiere educación, participación
+              y responsabilidad.
+            </p>
+
+          </div>
+
+        </aside>
+
+
+        <!-- CONCLUSIÓN -->
+        <div class="conclusion">
+
+          <p class="sobrelinea">
+            En síntesis
+          </p>
+
+          <p>
+            Ser ciudadano digital implica acceso, pero sobre todo
+            educación, participación y responsabilidad.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+      <nav class="pager" aria-label="Navegación entre páginas">
+
+        <a href="competencias.html" rel="prev" class="pager__siguiente">
+
+          <span aria-hidden="true">←</span>
+
+          Página anterior: Competencias digitales
+
+        </a>
+
+        <a href="informacion.html" rel="next" class="pager__siguiente">
+
+          Información y comunicación
+
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+
+    <div class="contenedor pie__contenido">
+
+      <div class="pie__marca">
+
+        <a href="index.html" class="marca marca--pie">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <p>
+          Magalí Gómez · 4.º año de secundaria · Orientación Informática
+        </p>
+
+      </div>
+
+
+      <div class="pie__enlaces">
+
+        <a href="#contenido">
+          Volver al inicio ↑
+        </a>
+
+        <a href="conclusiones.html">
+          Ver referencias ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

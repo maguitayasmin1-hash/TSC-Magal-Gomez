@@ -1,0 +1,1174 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Información y comunicación | Tecnología y Sociedad</title>
+
+  <meta name="description" content="Cómo reconocer información falsa, seleccionar contenidos de calidad, comprender el marketing y las redes sociales, y respetar los derechos de autor.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <!-- ENLACE DE ACCESIBILIDAD -->
+  <a class="salto" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+
+    <div class="contenedor">
+
+      <div class="cabecera__fila">
+
+        <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+
+        <!-- HERRAMIENTAS DE ACCESIBILIDAD -->
+        <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+
+          <span class="herramientas__titulo">
+            Accesibilidad
+          </span>
+
+          <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">
+            A−
+          </button>
+
+          <button type="button" id="texto-normal" aria-label="Restablecer tamaño de letra">
+            A
+          </button>
+
+          <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">
+            A+
+          </button>
+
+          <button type="button" id="contraste" aria-pressed="false">
+            ◐ Contraste
+          </button>
+
+        </div>
+
+
+        <!-- MENÚ RESPONSIVE -->
+        <button
+          type="button"
+          class="menu-boton"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú de navegación"
+        >
+          ☰ Menú
+        </button>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN PRINCIPAL -->
+      <nav id="menu-principal" class="menu" aria-label="Navegación principal">
+
+        <ul>
+
+          <li><a href="index.html">Inicio</a></li>
+
+          <li><a href="sociedad.html">Sociedad</a></li>
+
+          <li><a href="competencias.html">Competencias</a></li>
+
+          <li><a href="ciberciudadania.html">Ciberciudadanía</a></li>
+
+          <li>
+            <a href="informacion.html" aria-current="page">
+              Información
+            </a>
+          </li>
+
+          <li><a href="proteccion.html">Protección</a></li>
+
+          <li><a href="ciberviolencia.html">Ciberviolencia</a></li>
+
+          <li><a href="conclusiones.html">Conclusiones</a></li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+
+    <!-- PORTADA -->
+    <section class="portada" aria-labelledby="titulo-pagina">
+
+      <div class="contenedor portada__grid">
+
+        <div>
+
+          <p class="sobrelinea sobrelinea--clara">
+            05 · Información y comunicación digital
+          </p>
+
+          <h1 id="titulo-pagina">
+            Información y <em>comunicación</em>
+          </h1>
+
+          <p class="bajada">
+            Cómo reconocer información falsa, seleccionar contenidos
+            de calidad, comprender el marketing y las redes, y respetar
+            los derechos de autor.
+          </p>
+
+          <div class="portada__acciones">
+
+            <a href="#infodemia" class="boton boton--principal">
+              Explorar los temas
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#autor" class="enlace-portada">
+              Derechos de autor
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+          <p class="portada__nota">
+            Magalí Gómez · 4.º año · Orientación Informática
+          </p>
+
+        </div>
+
+
+
+<div class="portada__figura">
+
+  <p class="sobrelinea sobrelinea--clara">
+    INFORMACIÓN · ANÁLISIS · COMUNICACIÓN
+  </p>
+
+  <p class="portada__figura-titulo">
+    En un mundo conectado, saber comunicar también significa saber elegir qué información compartir.
+  </p>
+
+  <p class="portada__figura-texto">
+    Informarnos, verificar y respetar los contenidos digitales
+    son habilidades fundamentales para participar en Internet.
+  </p>
+
+</div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor contenido-principal">
+
+
+      <!-- ÍNDICE -->
+      <nav class="indice" aria-label="Secciones de esta página">
+
+        <div class="indice__titulo">
+
+          <span aria-hidden="true">☷</span>
+
+          <span>En esta página</span>
+
+        </div>
+
+        <ul>
+
+          <li><a href="#infodemia">Infodemia</a></li>
+
+          <li><a href="#curacion">Curación de contenido</a></li>
+
+          <li><a href="#marketing">Marketing digital</a></li>
+
+          <li><a href="#redes">Redes sociales</a></li>
+
+          <li><a href="#autor">Derechos de autor</a></li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- 01. INFODEMIA -->
+      <section class="seccion" id="infodemia" aria-labelledby="infodemia-t">
+
+        <p class="sobrelinea">
+          01 · Información y desinformación
+        </p>
+
+        <h2 id="infodemia-t">
+          Infodemia
+        </h2>
+
+        <p>
+          La infodemia es la sobreabundancia de información, tanto
+          verdadera como falsa o engañosa, que dificulta encontrar
+          fuentes confiables y orientación adecuada. El término
+          fue utilizado por la Organización Mundial de la Salud (OMS),
+          especialmente durante la pandemia de COVID-19, para describir
+          la rápida circulación de información y rumores.
+        </p>
+
+        <p>
+          Puede difundirse a través de redes sociales, medios de
+          comunicación, aplicaciones de mensajería y conversaciones
+          entre personas. Cuando se comparten contenidos sin verificar,
+          los rumores pueden alcanzar a muchas personas y dificultar
+          la toma de decisiones.
+        </p>
+
+
+        <h3>¿Cómo reconocer y prevenir la infodemia?</h3>
+
+        <p>
+          Antes de compartir una noticia o un mensaje, conviene
+          comprobar algunos aspectos:
+        </p>
+
+
+        <ul class="lista">
+
+          <li>
+            Consultar fuentes confiables y actualizadas, como
+            organismos oficiales, universidades y entidades científicas.
+          </li>
+
+          <li>
+            Comprobar quién publicó la información y cuándo.
+          </li>
+
+          <li>
+            Comparar la noticia con otras fuentes confiables.
+          </li>
+
+          <li>
+            No compartir cadenas, audios o mensajes de origen desconocido.
+          </li>
+
+          <li>
+            Desconfiar de contenidos que buscan provocar miedo,
+            enojo o una reacción emocional intensa.
+          </li>
+
+          <li>
+            Verificar imágenes, titulares y datos antes de difundirlos.
+          </li>
+
+        </ul>
+
+
+        <!-- INFOGRAFÍA -->
+        <figure class="imagen">
+
+          <img
+            src="img/infografia-infodemia.svg"
+            width="720"
+            height="440"
+            loading="lazy"
+            alt="Infografía titulada Seis pasos antes de compartir. Presenta seis recomendaciones: consultar fuentes confiables, comprobar autor y fecha, comparar información, evitar mensajes de origen desconocido, desconfiar de contenidos que provocan emociones intensas y verificar imágenes y datos."
+          >
+
+          <figcaption>
+            Infografía: seis pasos antes de compartir información.
+            El detalle de cada paso está explicado en la lista anterior.
+          </figcaption>
+
+        </figure>
+
+        <figure class="imagen imagen--infodemia">
+
+          <img
+            src="img/info.jpeg"
+            width="1055"
+            height="1490"
+            loading="lazy"
+            alt="Afiche sobre infodemia y noticias falsas. Describe la sobreabundancia y rápida propagación de información falsa, y recomienda analizar y verificar las fuentes."
+          >
+
+          <figcaption>
+            Afiche sobre infodemia, desinformación y verificación de fuentes.
+          </figcaption>
+
+        </figure>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Una regla fundamental</h3>
+
+            <p>
+              Que una noticia aparezca muchas veces en Internet
+              no significa que sea verdadera. Siempre es importante
+              verificar antes de compartir.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 02. CURACIÓN DE CONTENIDO -->
+      <section class="seccion" id="curacion" aria-labelledby="curacion-t">
+
+        <p class="sobrelinea">
+          02 · Selección y organización de información
+        </p>
+
+        <h2 id="curacion-t">
+          Curación de contenido
+        </h2>
+
+        <p>
+          Es el proceso de buscar, seleccionar, evaluar, organizar
+          y compartir información relevante y de calidad sobre
+          un tema determinado para un público específico.
+          No consiste en copiar y pegar: implica elegir materiales
+          confiables, darles un orden y presentarlos de manera útil.
+        </p>
+
+
+        <h3>Pasos para crear un plan de curación de contenido</h3>
+
+        <p>
+          Este proceso puede organizarse en seis etapas:
+        </p>
+
+
+        <ol class="tarjetas tarjetas--pasos" aria-label="Seis pasos para crear un plan de curación de contenido">
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">01</span>
+
+            <p class="sobrelinea">Planificación</p>
+
+            <h3>Definir el objetivo</h3>
+
+            <p>
+              Determinar qué se busca lograr y a quién estará
+              dirigido el contenido.
+            </p>
+
+          </li>
+
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">02</span>
+
+            <p class="sobrelinea">Investigación</p>
+
+            <h3>Identificar fuentes</h3>
+
+            <p>
+              Elegir sitios, blogs, noticias, redes sociales
+              y otros espacios donde encontrar materiales relevantes.
+            </p>
+
+          </li>
+
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">03</span>
+
+            <p class="sobrelinea">Evaluación</p>
+
+            <h3>Establecer criterios</h3>
+
+            <p>
+              Evaluar la actualidad, relevancia, calidad,
+              precisión y autoridad de las fuentes.
+            </p>
+
+          </li>
+
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">04</span>
+
+            <p class="sobrelinea">Organización</p>
+
+            <h3>Organizar y categorizar</h3>
+
+            <p>
+              Ordenar los materiales por tema, fecha, autor
+              u otro criterio, utilizando documentos u hojas
+              de cálculo.
+            </p>
+
+          </li>
+
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">05</span>
+
+            <p class="sobrelinea">Publicación</p>
+
+            <h3>Presentar el contenido</h3>
+
+            <p>
+              Elegir el formato más adecuado, como una página web,
+              un blog o un boletín.
+            </p>
+
+          </li>
+
+
+          <li class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">06</span>
+
+            <p class="sobrelinea">Seguimiento</p>
+
+            <h3>Evaluar y ajustar</h3>
+
+            <p>
+              Revisar si el contenido resulta útil y actualizar
+              el plan cuando sea necesario.
+            </p>
+
+          </li>
+
+        </ol>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Recordá</h3>
+
+            <p>
+              Curar contenido no es simplemente reunir información:
+              también implica analizarla, seleccionar lo importante
+              y presentarlo de manera comprensible.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 03. MARKETING DIGITAL -->
+      <section class="seccion" id="marketing" aria-labelledby="marketing-t">
+
+        <p class="sobrelinea">
+          03 · Comunicación y publicidad
+        </p>
+
+        <h2 id="marketing-t">
+          Marketing digital
+        </h2>
+
+        <p>
+          Es el conjunto de estrategias que utilizan Internet
+          y los medios digitales para dar a conocer una marca,
+          comunicarse con una audiencia y promocionar productos
+          o servicios. Busca comprender al público y atraer
+          personas mediante distintos canales.
+        </p>
+
+
+        <h3>Objetivos del marketing digital</h3>
+
+
+        <div class="tarjetas">
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">01</span>
+
+            <h3>Captar nuevos clientes</h3>
+
+            <p>
+              Atraer personas interesadas en un producto o servicio.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">02</span>
+
+            <h3>Fidelizar usuarios</h3>
+
+            <p>
+              Mantener una relación con quienes ya utilizan
+              un producto o servicio.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">03</span>
+
+            <h3>Posicionar una marca</h3>
+
+            <p>
+              Aumentar el reconocimiento y la presencia
+              de una marca en Internet.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">04</span>
+
+            <h3>Mejorar la competitividad</h3>
+
+            <p>
+              Fortalecer la presencia de una empresa frente
+              a sus competidores.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">05</span>
+
+            <h3>Incrementar las ventas</h3>
+
+            <p>
+              Facilitar la experiencia de compra y aumentar
+              las oportunidades comerciales.
+            </p>
+
+          </article>
+
+        </div>
+
+
+        <h3>Tipos de marketing digital</h3>
+
+        <p>
+          Seleccioná cada categoría para conocer sus características.
+          También podés recorrerlas utilizando el teclado.
+        </p>
+
+
+        <div class="acordeones">
+
+          <details>
+            <summary>SEO (optimización para motores de búsqueda)</summary>
+
+            <p>
+              Mejora el contenido y la estructura de un sitio
+              para que aparezca en mejores posiciones de los
+              buscadores sin pagar por cada aparición.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Email marketing</summary>
+
+            <p>
+              Utiliza el correo electrónico para informar novedades,
+              compartir contenidos y mantener la comunicación
+              con una audiencia.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing de contenidos</summary>
+
+            <p>
+              Crea y distribuye materiales útiles, como artículos,
+              videos, publicaciones e infografías, para atraer
+              a un público.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing de influencers</summary>
+
+            <p>
+              Colabora con personas que tienen una comunidad
+              de seguidores para difundir productos o servicios.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing en redes sociales</summary>
+
+            <p>
+              Promociona una marca y se comunica con el público
+              a través de plataformas sociales.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Inbound marketing</summary>
+
+            <p>
+              Busca atraer a las personas mediante contenidos
+              y soluciones relevantes, acompañándolas durante
+              su recorrido.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing conversacional</summary>
+
+            <p>
+              Promueve conversaciones con usuarios mediante
+              canales digitales para responder consultas
+              y conocer necesidades.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing automation</summary>
+
+            <p>
+              Utiliza herramientas de software para automatizar
+              tareas y comunicaciones de una estrategia.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Marketing de afiliados</summary>
+
+            <p>
+              Personas o sitios recomiendan productos y reciben
+              un beneficio por las ventas o acciones generadas.
+            </p>
+          </details>
+
+
+          <details>
+            <summary>Blended marketing</summary>
+
+            <p>
+              Combina estrategias de marketing tradicionales
+              con estrategias digitales.
+            </p>
+          </details>
+
+        </div>
+
+      </section>
+
+
+      <!-- 04. REDES SOCIALES -->
+      <section class="seccion" id="redes" aria-labelledby="redes-t">
+
+        <p class="sobrelinea">
+          04 · Interacción en Internet
+        </p>
+
+        <h2 id="redes-t">
+          Redes sociales
+        </h2>
+
+        <p>
+          Son espacios o plataformas que permiten a las personas
+          y organizaciones conectarse, comunicarse, compartir
+          contenidos e intercambiar información. En Internet
+          también facilitan la creación de comunidades alrededor
+          de intereses personales, educativos, laborales o culturales.
+        </p>
+
+
+        <h3>Clasificación de las redes sociales</h3>
+
+
+        <div class="tarjetas">
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">01</span>
+
+            <p class="sobrelinea">Sin conexión digital</p>
+
+            <h3>Redes analógicas u offline</h3>
+
+            <p>
+              Relaciones sociales que se desarrollan sin utilizar
+              sistemas electrónicos.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">02</span>
+
+            <p class="sobrelinea">En línea</p>
+
+            <h3>Redes digitales u online</h3>
+
+            <p>
+              Relaciones e intercambios que se realizan mediante
+              plataformas y dispositivos conectados.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">03</span>
+
+            <p class="sobrelinea">Combinación</p>
+
+            <h3>Redes mixtas</h3>
+
+            <p>
+              Combinan interacciones presenciales y digitales.
+            </p>
+
+          </article>
+
+        </div>
+
+
+        <h3>Redes sociales horizontales y verticales</h3>
+
+        <p>
+          Otra forma de clasificarlas es según el tipo de público
+          y los intereses que reúnen.
+        </p>
+
+
+        <div class="tabla-scroll" role="region" aria-label="Tabla comparativa de redes sociales horizontales y verticales" tabindex="0">
+
+          <table>
+
+            <caption>
+              Comparación de redes sociales horizontales y verticales
+            </caption>
+
+            <thead>
+
+              <tr>
+                <th scope="col">Tipo</th>
+                <th scope="col">Descripción</th>
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              <tr>
+
+                <th scope="row">
+                  Horizontales
+                </th>
+
+                <td>
+                  Plataformas generales que no se enfocan en un
+                  único tema. Permiten crear perfiles, compartir
+                  contenidos y relacionarse con personas con
+                  intereses diversos.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <th scope="row">
+                  Verticales
+                </th>
+
+                <td>
+                  Plataformas especializadas en un tema, actividad
+                  o comunidad determinada. Reúnen a personas que
+                  comparten intereses específicos, como la educación,
+                  el deporte, la música o el trabajo.
+                </td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <h3>Evolución de las redes sociales</h3>
+
+        <p>
+          Las redes sociales digitales comenzaron a desarrollarse
+          durante la década de 1990. Classmates.com, creado en 1995,
+          buscaba conectar a antiguos compañeros. Durante los años
+          siguientes surgieron nuevas comunidades y plataformas.
+          En 2004 apareció Facebook, que inicialmente estaba
+          orientado a redes universitarias y luego amplió su alcance.
+          Desde entonces, las plataformas y sus formas de interacción
+          continuaron cambiando.
+        </p>
+
+
+        <h3>Uso responsable de las redes sociales</h3>
+
+        <ul class="lista">
+
+          <li>
+            Configurar la privacidad de las cuentas.
+          </li>
+
+          <li>
+            Pensar antes de publicar o compartir información.
+          </li>
+
+          <li>
+            Respetar a otras personas y evitar mensajes de odio o acoso.
+          </li>
+
+          <li>
+            Verificar la información antes de difundirla.
+          </li>
+
+          <li>
+            Cuidar los datos personales y desconfiar de enlaces
+            o perfiles sospechosos.
+          </li>
+
+        </ul>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Para reflexionar</h3>
+
+            <p>
+              Las redes sociales nos permiten comunicarnos y
+              compartir conocimientos, pero también debemos
+              utilizarlas con responsabilidad y respeto.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 05. DERECHOS DE AUTOR -->
+      <section class="seccion" id="autor" aria-labelledby="autor-t">
+
+        <p class="sobrelinea">
+          05 · Ética y propiedad intelectual
+        </p>
+
+        <h2 id="autor-t">
+          Derechos de autor
+        </h2>
+
+        <p>
+          Los derechos de autor son normas jurídicas que protegen
+          las obras originales literarias, artísticas, musicales,
+          científicas y didácticas, estén publicadas o inéditas.
+          Reconocen la relación entre una persona autora y su
+          creación, y establecen condiciones para su utilización.
+        </p>
+
+
+        <h3>Derechos morales y patrimoniales</h3>
+
+
+        <div class="tarjetas">
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">01</span>
+
+            <p class="sobrelinea">Autoría</p>
+
+            <h3>Derechos morales</h3>
+
+            <p>
+              Reconocen el vínculo entre el autor y su obra,
+              por ejemplo, el reconocimiento de la autoría.
+            </p>
+
+          </article>
+
+
+          <article class="tarjeta">
+
+            <span class="tarjeta__num" aria-hidden="true">02</span>
+
+            <p class="sobrelinea">Utilización</p>
+
+            <h3>Derechos patrimoniales</h3>
+
+            <p>
+              Permiten al titular autorizar o controlar
+              determinados usos y obtener beneficios económicos
+              de la obra, de acuerdo con la ley.
+            </p>
+
+          </article>
+
+        </div>
+
+
+        <p>
+          El símbolo © representa el copyright o derecho de autor.
+          En Argentina, una norma central en esta materia es
+          la Ley 11.723 de Propiedad Intelectual.
+        </p>
+
+
+        <h3>Uso responsable de obras en Internet</h3>
+
+        <p>
+          Antes de utilizar una imagen, texto, música o video,
+          es importante revisar su licencia y las condiciones
+          de uso. Dar crédito al autor no siempre reemplaza
+          la necesidad de contar con autorización. Se pueden
+          utilizar materiales propios, obras de dominio público
+          o recursos publicados con licencias que permitan
+          el uso previsto.
+        </p>
+
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            !
+          </span>
+
+          <div>
+
+            <h3>Importante</h3>
+
+            <p>
+              Que una imagen sea gratuita para descargar no significa
+              que esté libre de condiciones. Siempre hay que revisar
+              la licencia y los requisitos de atribución.
+            </p>
+
+          </div>
+
+        </aside>
+
+
+        <!-- RECURSOS EXTERNOS -->
+        <div class="referencias">
+
+          <h3 id="ref-img">
+            Sitios para buscar imágenes y recursos
+          </h3>
+
+          <p>
+            Estos sitios permiten explorar imágenes y otros materiales
+            digitales. Antes de utilizarlos, revisá las condiciones
+            de cada recurso.
+          </p>
+
+          <ul>
+
+            <li>
+              <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">
+                Wikimedia Commons
+                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">
+                Unsplash
+                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">
+                Pexels
+                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://pixabay.com/" target="_blank" rel="noopener noreferrer">
+                Pixabay
+                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://openverse.org/" target="_blank" rel="noopener noreferrer">
+                Openverse
+                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <!-- CONCLUSIÓN -->
+        <div class="conclusion">
+
+          <p class="sobrelinea">
+            En síntesis
+          </p>
+
+          <p>
+            Antes de compartir, verificá; antes de usar una obra,
+            revisá su licencia; y al comunicarte, pensá en las
+            personas que están del otro lado.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+      <nav class="pager" aria-label="Navegación entre páginas">
+
+        <a href="ciberciudadania.html" rel="prev" class="pager__siguiente">
+
+          <span aria-hidden="true">←</span>
+
+          Página anterior: Ciberciudadanía
+
+        </a>
+
+        <a href="proteccion.html" rel="next" class="pager__siguiente">
+
+          Protección digital, diseño web e IA
+
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+
+    <div class="contenedor pie__contenido">
+
+      <div class="pie__marca">
+
+        <a href="index.html" class="marca marca--pie">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <p>
+          Magalí Gómez · 4.º año · Orientación Informática
+        </p>
+
+      </div>
+
+
+      <div class="pie__enlaces">
+
+        <a href="#contenido">
+          Volver al inicio ↑
+        </a>
+
+        <a href="conclusiones.html">
+          Ver referencias ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

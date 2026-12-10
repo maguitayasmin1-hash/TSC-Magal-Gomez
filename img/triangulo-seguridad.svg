@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="t d">
+<title id="t">Los tres pilares de la seguridad de la información</title>
+<desc id="d">Un triángulo con tres vértices: Confidencialidad, Integridad y Disponibilidad.</desc>
+<rect width="640" height="440" rx="20" fill="#FFF8EC"/>
+<polygon points="320,60 110,330 530,330" fill="#14213D" fill-opacity="0.08" stroke="#14213D" stroke-width="5"/>
+<g font-family="Verdana, sans-serif" text-anchor="middle">
+<text x="320" y="215" font-size="17" font-weight="700" fill="#14213D">Información</text><text x="320" y="238" font-size="17" font-weight="700" fill="#14213D">protegida</text></g>
+<circle cx="320" cy="60" r="20" fill="#B4380B"/><circle cx="110" cy="330" r="20" fill="#0A6B67"/><circle cx="530" cy="330" r="20" fill="#FCA311"/>
+<g font-family="Verdana, sans-serif">
+<text x="352" y="58" font-size="18" font-weight="700" fill="#14213D">Confidencialidad</text><text x="352" y="78" font-size="13" fill="#14213D">Solo accede quien está autorizado</text>
+<text x="110" y="385" font-size="18" font-weight="700" fill="#14213D" text-anchor="middle">Integridad</text><text x="110" y="406" font-size="13" fill="#14213D" text-anchor="middle">Datos correctos y sin cambios</text>
+<text x="530" y="385" font-size="18" font-weight="700" fill="#14213D" text-anchor="middle">Disponibilidad</text><text x="530" y="406" font-size="13" fill="#14213D" text-anchor="middle">Accesible cuando se necesita</text></g>
+</svg>

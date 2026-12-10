@@ -1,0 +1,689 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Inicio | Tecnología y Sociedad</title>
+
+  <meta name="description" content="Un recorrido para entender cómo la tecnología transforma la sociedad y cómo usarla de manera crítica, segura y responsable.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <a class="salto" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+
+    <div class="contenedor">
+
+      <div class="cabecera__fila">
+
+        <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+
+          <span class="herramientas__titulo">Accesibilidad</span>
+
+          <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">
+            A−
+          </button>
+
+          <button type="button" id="texto-normal" aria-label="Restablecer tamaño de letra">
+            A
+          </button>
+
+          <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">
+            A+
+          </button>
+
+          <button type="button" id="contraste" aria-pressed="false">
+            ◐ Contraste
+          </button>
+
+        </div>
+
+        <button
+          type="button"
+          class="menu-boton"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú de navegación"
+        >
+          ☰ Menú
+        </button>
+
+      </div>
+
+      <!-- NAVEGACIÓN PRINCIPAL -->
+      <nav id="menu-principal" class="menu" aria-label="Navegación principal">
+
+        <ul>
+
+          <li>
+            <a href="index.html" aria-current="page">Inicio</a>
+          </li>
+
+          <li>
+            <a href="sociedad.html">Sociedad</a>
+          </li>
+
+          <li>
+            <a href="competencias.html">Competencias</a>
+          </li>
+
+          <li>
+            <a href="ciberciudadania.html">Ciberciudadanía</a>
+          </li>
+
+          <li>
+            <a href="informacion.html">Información</a>
+          </li>
+
+          <li>
+            <a href="proteccion.html">Protección</a>
+          </li>
+
+          <li>
+            <a href="ciberviolencia.html">Ciberviolencia</a>
+          </li>
+
+          <li>
+            <a href="conclusiones.html">Conclusiones</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- PORTADA -->
+    <section class="portada" aria-labelledby="titulo-pagina">
+
+      <div class="contenedor portada__grid">
+
+        <div class="portada__texto">
+
+          <p class="sobrelinea sobrelinea--clara">
+            Un recorrido para entender nuestro mundo
+          </p>
+
+          <h1 id="titulo-pagina">
+            Tecnología <em>y</em> Sociedad
+          </h1>
+
+          <p class="bajada">
+            Vivimos conectados. Comprender la tecnología es comprender
+            cómo nos relacionamos, aprendemos y participamos en sociedad.
+          </p>
+
+          <div class="portada__acciones">
+
+            <a href="#recorrido" class="boton boton--principal">
+              Explorar los temas
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#proyecto" class="enlace-portada">
+              El proyecto
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+          <p class="portada__nota">
+            ♧ Magalí Gómez · 4.º año · Orientación Informática
+          </p>
+
+        </div>
+
+
+        <figure class="portada__figura">
+
+          <img
+            src="img/hero-conectados.svg"
+            width="640"
+            height="420"
+            alt="Un globo terráqueo conectado mediante líneas con un celular, una computadora, una tableta y una persona."
+          >
+
+          <figcaption>
+            Personas, ideas y tecnologías. Un mismo mundo.
+          </figcaption>
+
+        </figure>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor contenido-principal">
+
+
+      <!-- ÍNDICE SECUNDARIO -->
+      <nav class="indice" aria-label="Secciones de esta página">
+
+        <div class="indice__titulo">
+
+          <span aria-hidden="true">☷</span>
+
+          <span>En esta página</span>
+
+        </div>
+
+        <ul>
+
+          <li>
+            <a href="#recorrido">Tu recorrido</a>
+          </li>
+
+          <li>
+            <a href="#proyecto">El proyecto</a>
+          </li>
+
+          <li>
+            <a href="#accesibilidad">Accesibilidad</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- RECORRIDO -->
+      <section class="seccion seccion--recorrido" id="recorrido" aria-labelledby="recorrido-titulo">
+
+        <div class="seccion__encabezado">
+
+          <div>
+
+            <p class="sobrelinea">
+              01 · El mapa de contenidos
+            </p>
+
+            <h2 id="recorrido-titulo">
+              Tu recorrido por el sitio
+            </h2>
+
+            <p class="seccion__descripcion">
+              Empezá por el primer tema o elegí el que más te interese.
+            </p>
+
+          </div>
+
+          <span class="contador">
+            ▫ 7 temas · A tu ritmo
+          </span>
+
+        </div>
+
+
+        <ol class="tarjetas" aria-label="Temas del sitio">
+
+          <li>
+
+            <a class="tarjeta" href="sociedad.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">01</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">◎</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Contexto
+              </span>
+
+              <h3>Tecnología, TIC y sociedad</h3>
+
+              <p>
+                Qué es la tecnología y cómo las TIC transforman
+                nuestra vida y el conocimiento.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+
+          <li>
+
+            <a class="tarjeta" href="competencias.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">02</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">♧</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Habilidades
+              </span>
+
+              <h3>Competencias digitales</h3>
+
+              <p>
+                Conocimientos, habilidades y actitudes para usar
+                la tecnología con criterio.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+
+          <li>
+
+            <a class="tarjeta" href="ciberciudadania.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">03</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">♙</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Participación
+              </span>
+
+              <h3>Ciberciudadanía</h3>
+
+              <p>
+                Derechos, responsabilidades e identidad en una
+                sociedad cada vez más conectada.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+
+          <li>
+
+            <a class="tarjeta" href="informacion.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">04</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">▣</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Comunicación
+              </span>
+
+              <h3>Información y comunicación</h3>
+
+              <p>
+                Información, redes sociales, contenidos digitales
+                y derechos de autor.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+
+          <li>
+
+            <a class="tarjeta" href="proteccion.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">05</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">◇</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Seguridad
+              </span>
+
+              <h3>Protección, diseño web e IA</h3>
+
+              <p>
+                Cuidar los datos, diseñar sitios accesibles y
+                comprender la inteligencia artificial.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+
+          <li>
+
+            <a class="tarjeta" href="ciberviolencia.html">
+
+              <div class="tarjeta__superior">
+
+                <span class="tarjeta__numero">06</span>
+
+                <span class="tarjeta__icono" aria-hidden="true">♡</span>
+
+              </div>
+
+              <span class="tarjeta__categoria">
+                Convivencia
+              </span>
+
+              <h3>Ciberviolencia</h3>
+
+              <p>
+                Reconocer las agresiones digitales, prevenirlas
+                y saber dónde pedir ayuda.
+              </p>
+
+              <span class="tarjeta__enlace">
+                Explorar tema
+                <span aria-hidden="true">↗</span>
+              </span>
+
+            </a>
+
+          </li>
+
+        </ol>
+
+
+        <!-- TARJETA FINAL -->
+        <a href="conclusiones.html" class="tarjeta-final">
+
+          <span class="tarjeta-final__numero">07</span>
+
+          <div class="tarjeta-final__contenido">
+
+            <h3>Conclusiones y referencias</h3>
+
+            <p>
+              Una mirada al camino recorrido y las fuentes
+              para seguir aprendiendo.
+            </p>
+
+          </div>
+
+          <span class="tarjeta-final__enlace">
+            Cerrar el recorrido
+            <span aria-hidden="true">→</span>
+          </span>
+
+        </a>
+
+      </section>
+
+
+      <!-- PRESENTACIÓN DEL PROYECTO -->
+      <section class="seccion seccion--proyecto" id="proyecto" aria-labelledby="proyecto-titulo">
+
+        <div class="proyecto__titulo">
+
+          <p class="sobrelinea">
+            02 · El proyecto
+          </p>
+
+          <h2 id="proyecto-titulo">
+            Aprender para participar mejor.
+          </h2>
+
+        </div>
+
+
+        <div class="proyecto__contenido">
+
+          <p class="proyecto__destacado">
+            La tecnología está presente en casi todos los aspectos
+            de nuestra vida. Pero ¿nos detenemos a pensar cómo nos
+            transforma?
+          </p>
+
+          <p>
+            Este espacio te invita a mirar más allá de las pantallas.
+            Vamos a explorar cómo las herramientas digitales influyen
+            en nuestra manera de comunicarnos, aprender, trabajar y
+            participar en la vida social.
+          </p>
+
+          <aside class="proposito">
+
+            <span class="proposito__icono" aria-hidden="true">◎</span>
+
+            <div>
+
+              <h3>Nuestro propósito</h3>
+
+              <p>
+                Comprender la tecnología con una mirada crítica y
+                responsable, reconocer sus oportunidades y aprender
+                a cuidar de nosotros y de los demás.
+              </p>
+
+            </div>
+
+          </aside>
+
+        </div>
+
+      </section>
+
+
+      <!-- ACCESIBILIDAD -->
+      <section class="accesibilidad" id="accesibilidad">
+
+        <details class="accesibilidad__desplegable">
+
+          <summary>
+
+            <span class="accesibilidad__icono" aria-hidden="true">
+              
+            </span>
+
+            <span class="accesibilidad__texto">
+
+              <strong>Un espacio para todas las personas</strong>
+
+              <small>
+                Lectura adaptable, navegación con teclado y alto contraste.
+              </small>
+
+            </span>
+
+            <span class="accesibilidad__flecha" aria-hidden="true">
+              ⌄
+            </span>
+
+          </summary>
+
+
+          <div class="accesibilidad__contenido">
+
+            <p>
+              Diseñamos este sitio para que la mayor cantidad de personas
+              posible pueda acceder a la información y navegar sin barreras.
+            </p>
+
+            <ul>
+
+              <li>
+                <strong>Navegación por teclado:</strong>
+                podés recorrer los enlaces con Tab y activarlos con Enter.
+              </li>
+
+              <li>
+                <strong>Tamaño de texto:</strong>
+                los controles A−, A y A+ permiten adaptar la lectura.
+              </li>
+
+              <li>
+                <strong>Alto contraste:</strong>
+                permite cambiar los colores para facilitar la visualización.
+              </li>
+
+              <li>
+                <strong>Imágenes descriptivas:</strong>
+                las imágenes informativas incluyen textos alternativos.
+              </li>
+
+              <li>
+                <strong>Diseño adaptable:</strong>
+                el contenido se reorganiza para celulares, tabletas y computadoras.
+              </li>
+
+              <li>
+                <strong>Movimiento reducido:</strong>
+                se respetan las preferencias del dispositivo para reducir animaciones.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </details>
+
+      </section>
+
+
+      <!-- NAVEGACIÓN FINAL -->
+      <nav class="pager" aria-label="Continuar el recorrido">
+
+        <div>
+
+          <p class="sobrelinea">
+            ¿Empezamos?
+          </p>
+
+          <h2>Todo comienza con una pregunta.</h2>
+
+        </div>
+
+        <a href="sociedad.html" class="pager__siguiente">
+
+          Tecnología, TIC y sociedad
+
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+
+    <div class="contenedor pie__contenido">
+
+      <div class="pie__marca">
+
+        <a href="index.html" class="marca marca--pie">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <p>
+          Magalí Gómez· 4.º año · Orientación Informática
+        </p>
+
+      </div>
+
+
+      <div class="pie__enlaces">
+
+        <a href="#contenido">
+          Volver al inicio ↑
+        </a>
+
+        <a href="conclusiones.html">
+          Ver referencias ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

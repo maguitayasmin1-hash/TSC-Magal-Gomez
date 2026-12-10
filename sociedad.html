@@ -1,0 +1,702 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Tecnología, TIC y sociedad | Tecnología y Sociedad</title>
+
+  <meta name="description" content="Qué entendemos por tecnología, cómo se relacionan las TIC con el conocimiento y por qué hablamos de nuevas formas de sociedad.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <!-- ENLACE DE ACCESIBILIDAD -->
+  <a class="salto" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+
+    <div class="contenedor">
+
+      <div class="cabecera__fila">
+
+        <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+
+        <!-- HERRAMIENTAS DE ACCESIBILIDAD -->
+        <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+
+          <span class="herramientas__titulo">
+            Accesibilidad
+          </span>
+
+          <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">
+            A−
+          </button>
+
+          <button type="button" id="texto-normal" aria-label="Restablecer tamaño de letra">
+            A
+          </button>
+
+          <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">
+            A+
+          </button>
+
+          <button type="button" id="contraste" aria-pressed="false">
+            ◐ Contraste
+          </button>
+
+        </div>
+
+
+        <button
+          type="button"
+          class="menu-boton"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú de navegación"
+        >
+          ☰ Menú
+        </button>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN PRINCIPAL -->
+      <nav id="menu-principal" class="menu" aria-label="Navegación principal">
+
+        <ul>
+
+          <li>
+            <a href="index.html">Inicio</a>
+          </li>
+
+          <li>
+            <a href="sociedad.html" aria-current="page">Sociedad</a>
+          </li>
+
+          <li>
+            <a href="competencias.html">Competencias</a>
+          </li>
+
+          <li>
+            <a href="ciberciudadania.html">Ciberciudadanía</a>
+          </li>
+
+          <li>
+            <a href="informacion.html">Información</a>
+          </li>
+
+          <li>
+            <a href="proteccion.html">Protección</a>
+          </li>
+
+          <li>
+            <a href="ciberviolencia.html">Ciberviolencia</a>
+          </li>
+
+          <li>
+            <a href="conclusiones.html">Conclusiones</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+
+    <!-- PORTADA DEL TEMA -->
+    <section class="portada" aria-labelledby="titulo-pagina">
+
+      <div class="contenedor portada__grid">
+
+        <div class="portada__texto">
+
+          <p class="sobrelinea sobrelinea--clara">
+            02 · Contexto y transformación social
+          </p>
+
+          <h1 id="titulo-pagina">
+            Tecnología, TIC <em>y</em> sociedad
+          </h1>
+
+          <p class="bajada">
+            Qué entendemos por tecnología, cómo se relacionan
+            las TIC con el conocimiento y por qué hablamos
+            de nuevas formas de sociedad.
+          </p>
+
+          <div class="portada__acciones">
+
+            <a href="#tecnologia" class="boton boton--principal">
+              Comenzar a leer
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#sociedades" class="enlace-portada">
+              Ir a las sociedades
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+          <p class="portada__nota">
+            Magalí Gómez · 4.º año · Orientación Informática
+          </p>
+
+        </div>
+
+
+        <!-- BLOQUE COMPLEMENTARIO -->
+        <div class="portada__figura">
+
+          <p class="sobrelinea sobrelinea--clara">
+            En este capítulo
+          </p>
+
+          <p style="font-family: var(--f-titulo); font-size: 1.7rem; line-height: 1.4;">
+            De la tecnología que utilizamos al conocimiento que construimos.
+          </p>
+
+          <p style="color: #CDD4DF; font-size: .9rem;">
+            Cinco conceptos para comprender cómo las herramientas
+            digitales transforman nuestra forma de vivir y relacionarnos.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor contenido-principal">
+
+
+      <!-- ÍNDICE DE LA PÁGINA -->
+      <nav class="indice" aria-label="Secciones de esta página">
+
+        <div class="indice__titulo">
+          <span aria-hidden="true">☷</span>
+          <span>En esta página</span>
+        </div>
+
+        <ul>
+
+          <li>
+            <a href="#tecnologia">Tecnología</a>
+          </li>
+
+          <li>
+            <a href="#tic">TIC</a>
+          </li>
+
+          <li>
+            <a href="#conocimiento">Conocimiento</a>
+          </li>
+
+          <li>
+            <a href="#sociedades">Sociedades</a>
+          </li>
+
+          <li>
+            <a href="#trabajadores">Trabajadores</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- 01. TECNOLOGÍA -->
+      <section class="seccion" id="tecnologia" aria-labelledby="tecnologia-t">
+
+        <p class="sobrelinea">
+          01 · Conceptos fundamentales
+        </p>
+
+        <h2 id="tecnologia-t">
+          ¿Qué es la tecnología?
+        </h2>
+
+        <p>
+          La tecnología es el conjunto de conocimientos, técnicas,
+          herramientas y procesos que las personas desarrollan y
+          utilizan para resolver problemas, satisfacer necesidades
+          y transformar su entorno.
+        </p>
+
+        <p>
+          No se limita a los aparatos electrónicos: también incluye
+          métodos, materiales, sistemas y formas de organización.
+        </p>
+
+        <p>
+          En informática, la tecnología se relaciona especialmente
+          con el diseño, el desarrollo y el uso de dispositivos,
+          programas y redes que permiten procesar, almacenar y
+          transmitir información.
+        </p>
+
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">◎</span>
+
+          <div>
+
+            <h3>Para recordar</h3>
+
+            <p>
+              La tecnología no es solamente aquello que funciona
+              con electricidad. También comprende los conocimientos
+              y procedimientos que las personas crean para resolver
+              necesidades.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+
+      <!-- 02. TIC -->
+      <section class="seccion" id="tic" aria-labelledby="tic-t">
+
+        <p class="sobrelinea">
+          02 · Herramientas digitales
+        </p>
+
+        <h2 id="tic-t">
+          Tecnologías de la Información y la Comunicación (TIC)
+        </h2>
+
+        <p>
+          Las TIC son el conjunto de recursos, herramientas,
+          dispositivos, programas y redes que permiten recopilar,
+          procesar, almacenar y transmitir información.
+        </p>
+
+        <p>
+          Integran diferentes formatos, como texto, imágenes,
+          audio y video, y facilitan la comunicación y el
+          intercambio de datos.
+        </p>
+
+        <h3>Algunos ejemplos de TIC</h3>
+
+        <ul>
+
+          <li>
+            Las computadoras y los teléfonos celulares.
+          </li>
+
+          <li>
+            Internet.
+          </li>
+
+          <li>
+            Las plataformas educativas.
+          </li>
+
+          <li>
+            Los servicios de almacenamiento en la nube.
+          </li>
+
+          <li>
+            Las redes sociales.
+          </li>
+
+        </ul>
+
+      </section>
+
+
+      <!-- 03. CONOCIMIENTO Y SOCIEDAD -->
+      <section class="seccion" id="conocimiento" aria-labelledby="conocimiento-t">
+
+        <p class="sobrelinea">
+          03 · Personas y conocimiento
+        </p>
+
+        <h2 id="conocimiento-t">
+          Conocimiento y sociedad
+        </h2>
+
+        <h3>¿Qué es el conocimiento?</h3>
+
+        <p>
+          El <strong>conocimiento</strong> es la comprensión que
+          construimos al interpretar, relacionar y utilizar información
+          y experiencias.
+        </p>
+
+        <p>
+          No consiste solamente en acumular datos: implica poder
+          analizarlos y aplicarlos para comprender situaciones
+          o resolver problemas.
+        </p>
+
+        <h3>¿Qué es la sociedad?</h3>
+
+        <p>
+          La <strong>sociedad</strong> es un conjunto de personas
+          que conviven y se relacionan dentro de una comunidad,
+          compartiendo normas, instituciones, cultura y formas
+          de organización.
+        </p>
+
+        <p>
+          La tecnología y el conocimiento influyen en su desarrollo
+          y en sus transformaciones.
+        </p>
+
+      </section>
+
+
+      <!-- 04. SOCIEDAD DE LA INFORMACIÓN Y DEL CONOCIMIENTO -->
+      <section class="seccion" id="sociedades" aria-labelledby="sociedades-t">
+
+        <p class="sobrelinea">
+          04 · Transformaciones sociales
+        </p>
+
+        <h2 id="sociedades-t">
+          Sociedad de la información y del conocimiento
+        </h2>
+
+        <h3>Sociedad de la información</h3>
+
+        <p>
+          Es una sociedad vinculada al desarrollo de las tecnologías
+          y a la circulación de grandes cantidades de información.
+          Las personas y las organizaciones recopilan, producen
+          y comparten datos mediante redes y herramientas digitales.
+        </p>
+
+
+        <h3>Sociedad del conocimiento</h3>
+
+        <p>
+          Es una sociedad en la que la información se analiza,
+          se comprende y se transforma en conocimiento útil.
+          El saber se considera un recurso importante para impulsar
+          la innovación, la educación, la participación y el
+          bienestar común.
+        </p>
+
+
+        <h3>Diferencia entre ambas</h3>
+
+        <div class="tabla-scroll" role="region" aria-label="Tabla comparativa entre las dos sociedades. Se puede desplazar horizontalmente si es necesario." tabindex="0">
+
+          <table>
+
+            <caption>
+              Diferencias entre la sociedad de la información
+              y la sociedad del conocimiento
+            </caption>
+
+            <thead>
+
+              <tr>
+
+                <th scope="col">
+                  Sociedad de la información
+                </th>
+
+                <th scope="col">
+                  Sociedad del conocimiento
+                </th>
+
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              <tr>
+
+                <td>
+                  Se centra en producir, almacenar y transmitir
+                  grandes cantidades de información.
+                </td>
+
+                <td>
+                  Se centra en interpretar, evaluar y aplicar
+                  la información para generar conocimiento.
+                </td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <p>
+          Ambas se complementan: la información es una base para
+          construir conocimiento, pero para lograrlo es necesario
+          analizarla y comprenderla.
+        </p>
+
+      </section>
+
+
+      <!-- 05. TRABAJADORES DEL CONOCIMIENTO -->
+      <section class="seccion" id="trabajadores" aria-labelledby="trabajadores-t">
+
+        <p class="sobrelinea">
+          05 · El conocimiento en el trabajo
+        </p>
+
+        <h2 id="trabajadores-t">
+          Trabajadores del conocimiento
+        </h2>
+
+        <p>
+          El término fue acuñado por Peter Drucker en 1959.
+          Se refiere a las personas cuyo trabajo se basa principalmente
+          en utilizar sus conocimientos y capacidades intelectuales
+          para generar ideas, analizar información, resolver problemas
+          y proponer soluciones.
+        </p>
+
+        <p>
+          A diferencia de quienes se limitan a seguir instrucciones,
+          estos trabajadores aportan criterio propio, creatividad
+          y experiencia para mejorar las actividades de una organización.
+        </p>
+
+
+        <h3>Características principales</h3>
+
+        <ul>
+
+          <li>
+            <strong>Autonomía y autogestión:</strong>
+            organizan su trabajo y toman decisiones dentro de su área.
+          </li>
+
+          <li>
+            <strong>Pensamiento crítico:</strong>
+            analizan información antes de decidir.
+          </li>
+
+          <li>
+            <strong>Creatividad e innovación:</strong>
+            proponen ideas y nuevas soluciones.
+          </li>
+
+          <li>
+            <strong>Aprendizaje continuo:</strong>
+            actualizan sus conocimientos y se adaptan a los cambios.
+          </li>
+
+          <li>
+            <strong>Colaboración y comunicación:</strong>
+            comparten información y trabajan con otras personas.
+          </li>
+
+        </ul>
+
+
+        <h3>¿Cómo pueden favorecerlos las organizaciones?</h3>
+
+        <p>
+          Las organizaciones pueden aprovechar mejor sus capacidades
+          si escuchan sus propuestas, fortalecen las relaciones laborales,
+          comparten información y promueven estructuras de trabajo
+          colaborativas.
+        </p>
+
+        <p>
+          La confianza y la autonomía ayudan a que estos trabajadores
+          aporten sus conocimientos.
+        </p>
+
+
+        <!-- EJEMPLO -->
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">◎</span>
+
+          <div>
+
+            <h3>Ejemplo práctico</h3>
+
+            <p>
+              Una persona especializada en desarrollo de software
+              puede analizar las necesidades de una empresa,
+              proponer una solución digital y colaborar con su
+              equipo para implementarla.
+            </p>
+
+          </div>
+
+        </aside>
+
+
+        <!-- RECURSO COMPLEMENTARIO -->
+        <aside class="referencias" aria-labelledby="ref-soc">
+
+          <h3 id="ref-soc">
+            Para seguir aprendiendo
+          </h3>
+
+          <p>
+            Podés complementar este tema con el siguiente
+            material audiovisual:
+          </p>
+
+          <ul>
+
+            <li>
+              Video sobre sociedad de la información y del conocimiento:
+
+              <a
+                href="https://www.youtube.com/watch?v=Zzrxqh_JZV4"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver video en YouTube (se abre en una pestaña nueva)
+              </a>
+
+            </li>
+
+          </ul>
+
+        </aside>
+
+
+        <!-- CONCLUSIÓN -->
+        <div class="conclusion">
+
+          <p class="sobrelinea">
+            En síntesis
+          </p>
+
+          <p>
+            La información es la materia prima; el conocimiento
+            aparece cuando la analizamos, la comprendemos y la
+            usamos para resolver problemas.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+      <nav class="pager" aria-label="Navegación entre páginas">
+
+        <a href="index.html" rel="prev" class="pager__siguiente">
+
+          <span aria-hidden="true">←</span>
+
+          Página anterior: Inicio
+
+        </a>
+
+        <a href="competencias.html" rel="next" class="pager__siguiente">
+
+          Competencias digitales
+
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+
+    <div class="contenedor pie__contenido">
+
+      <div class="pie__marca">
+
+        <a href="index.html" class="marca marca--pie">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <p>
+          Magalí Gómez · 4.º año · Orientación Informática
+        </p>
+
+      </div>
+
+
+      <div class="pie__enlaces">
+
+        <a href="#contenido">
+          Volver al inicio ↑
+        </a>
+
+        <a href="conclusiones.html">
+          Ver referencias ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Competencias digitales | Tecnología y Sociedad</title>
+
+  <meta name="description" content="Los conocimientos, habilidades y actitudes que necesitamos para usar la tecnología de forma creativa, crítica y segura.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+  <!-- ENLACE DE ACCESIBILIDAD -->
+  <a class="salto" href="#contenido">
+    Saltar al contenido principal
+  </a>
+
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+
+    <div class="contenedor">
+
+      <div class="cabecera__fila">
+
+        <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+
+        <!-- HERRAMIENTAS DE ACCESIBILIDAD -->
+        <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+
+          <span class="herramientas__titulo">
+            Accesibilidad
+          </span>
+
+          <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">
+            A−
+          </button>
+
+          <button type="button" id="texto-normal" aria-label="Restablecer tamaño de letra">
+            A
+          </button>
+
+          <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">
+            A+
+          </button>
+
+          <button type="button" id="contraste" aria-pressed="false">
+            ◐ Contraste
+          </button>
+
+        </div>
+
+
+        <!-- MENÚ PARA DISPOSITIVOS PEQUEÑOS -->
+        <button
+          type="button"
+          class="menu-boton"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú de navegación"
+        >
+          ☰ Menú
+        </button>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN PRINCIPAL -->
+      <nav id="menu-principal" class="menu" aria-label="Navegación principal">
+
+        <ul>
+
+          <li>
+            <a href="index.html">Inicio</a>
+          </li>
+
+          <li>
+            <a href="sociedad.html">Sociedad</a>
+          </li>
+
+          <li>
+            <a href="competencias.html" aria-current="page">Competencias</a>
+          </li>
+
+          <li>
+            <a href="ciberciudadania.html">Ciberciudadanía</a>
+          </li>
+
+          <li>
+            <a href="informacion.html">Información</a>
+          </li>
+
+          <li>
+            <a href="proteccion.html">Protección</a>
+          </li>
+
+          <li>
+            <a href="ciberviolencia.html">Ciberviolencia</a>
+          </li>
+
+          <li>
+            <a href="conclusiones.html">Conclusiones</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+
+    <!-- PORTADA -->
+    <section class="portada" aria-labelledby="titulo-pagina">
+
+      <div class="contenedor portada__grid">
+
+        <div>
+
+          <p class="sobrelinea sobrelinea--clara">
+            03 · Habilidades para el mundo digital
+          </p>
+
+          <h1 id="titulo-pagina">
+            Competencias <em>digitales</em>
+          </h1>
+
+          <p class="bajada">
+            Los conocimientos, habilidades y actitudes que necesitamos
+            para usar la tecnología de forma creativa, crítica y segura.
+          </p>
+
+          <div class="portada__acciones">
+
+            <a href="#que-son" class="boton boton--principal">
+              Comenzar a leer
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#areas" class="enlace-portada">
+              Explorar las cinco áreas
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+          <p class="portada__nota">
+            Magalí Gómez · 4.º año · Orientación Informática
+          </p>
+
+        </div>
+
+
+        <!-- BLOQUE COMPLEMENTARIO -->
+        <div class="portada__figura">
+
+          <p class="sobrelinea sobrelinea--clara">
+            Aprender · Crear · Participar
+          </p>
+
+          <p style="font-family: var(--f-titulo); font-size: 1.8rem; line-height: 1.4;">
+            Ser parte del mundo digital requiere mucho más que saber utilizar dispositivos.
+          </p>
+
+          <p style="color: #CDD4DF; font-size: .9rem;">
+            Necesitamos aprender a informarnos, comunicarnos,
+            crear, protegernos y resolver problemas.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="contenedor contenido-principal">
+
+
+      <!-- ÍNDICE -->
+      <nav class="indice" aria-label="Secciones de esta página">
+
+        <div class="indice__titulo">
+
+          <span aria-hidden="true">☷</span>
+
+          <span>En esta página</span>
+
+        </div>
+
+        <ul>
+
+          <li>
+            <a href="#que-son">¿Qué son?</a>
+          </li>
+
+          <li>
+            <a href="#areas">Las cinco áreas</a>
+          </li>
+
+          <li>
+            <a href="#video">Video explicativo</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- 01. DEFINICIÓN -->
+      <section class="seccion" id="que-son" aria-labelledby="que-son-t">
+
+        <p class="sobrelinea">
+          01 · Conceptos fundamentales
+        </p>
+
+        <h2 id="que-son-t">
+          ¿Qué son las competencias digitales?
+        </h2>
+
+        <p>
+          Son el conjunto de conocimientos, habilidades y actitudes
+          que permiten utilizar las tecnologías de manera creativa,
+          crítica y segura. Sirven para buscar y evaluar información,
+          comunicarse, aprender, crear contenidos, resolver problemas
+          y participar en la sociedad.
+        </p>
+
+        <p>
+          La competencia digital no consiste únicamente en saber
+          manejar un dispositivo o una aplicación. También requiere
+          comprender la información, reconocer riesgos, respetar
+          a otras personas y adaptarse a los cambios tecnológicos.
+        </p>
+
+
+        <!-- IDEA PRINCIPAL -->
+        <aside class="proposito">
+
+          <span class="proposito__icono" aria-hidden="true">
+            ◎
+          </span>
+
+          <div>
+
+            <h3>Idea principal</h3>
+
+            <p>
+              Ser competente digitalmente significa utilizar la
+              tecnología con criterio, responsabilidad y autonomía,
+              aprovechando sus posibilidades y reconociendo sus riesgos.
+            </p>
+
+          </div>
+
+        </aside>
+
+      </section>
+
+      <!-- VIDEO EXPLICATIVO -->
+      <section class="seccion" id="video" aria-labelledby="video-t">
+
+        <p class="sobrelinea">
+          02 · Material audiovisual
+        </p>
+
+        <h2 id="video-t">
+          ¿Qué son las competencias digitales?
+        </h2>
+
+        <p>
+          Este video de CyL Digital presenta una explicación breve sobre
+          las competencias digitales y la diferencia entre usar tecnología
+          y desarrollar una competencia digital.
+        </p>
+
+        <div class="video-responsive">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/FzFoDFz967c?rel=0"
+            title="¿Qué son las competencias digitales?"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <p>
+          <a
+            href="https://www.cyldigital.es/autoformacion/que-son-las-competencias-digitales"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver el recurso original en CyL Digital
+            <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+          </a>
+        </p>
+
+      </section>
+
+
+      <!-- 02. LAS CINCO ÁREAS -->
+      <section class="seccion" id="areas" aria-labelledby="areas-t">
+
+        <p class="sobrelinea">
+          03 · Habilidades y conocimientos
+        </p>
+
+        <h2 id="areas-t">
+          Las cinco áreas de las competencias digitales
+        </h2>
+
+        <p>
+          Las competencias digitales se organizan en cinco grandes
+          áreas. Cada una reúne conocimientos, habilidades y actitudes
+          necesarias para desenvolverse en el entorno digital.
+        </p>
+
+        <p>
+          A continuación, presentamos sus características principales.
+        </p>
+
+        <figure class="imagen">
+          <img
+            src="img/cuadro.jpeg"
+            width="1536"
+            height="1024"
+            alt="Infografía de las cinco áreas de competencias digitales: información y alfabetización informacional, comunicación y colaboración, creación de contenidos digitales, seguridad y resolución de problemas. Incluye competencias específicas de cada área."
+            loading="lazy"
+          >
+          <figcaption>
+            Las cinco áreas de competencias digitales y algunas de sus competencias específicas.
+          </figcaption>
+        </figure>
+
+
+
+        <!-- CONCLUSIÓN -->
+        <div class="conclusion">
+
+          <p class="sobrelinea">
+            En síntesis
+          </p>
+
+          <p>
+            Ser competente digitalmente es más que manejar aparatos:
+            es comprender, cuidarse, respetar a los demás y seguir aprendiendo.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+      <nav class="pager" aria-label="Navegación entre páginas">
+
+        <a href="sociedad.html" rel="prev" class="pager__siguiente">
+
+          <span aria-hidden="true">←</span>
+
+          Página anterior: Tecnología, TIC y sociedad
+
+        </a>
+
+        <a href="ciberciudadania.html" rel="next" class="pager__siguiente">
+
+          Ciberciudadanía
+
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+
+    <div class="contenedor pie__contenido">
+
+      <div class="pie__marca">
+
+        <a href="index.html" class="marca marca--pie">
+
+          <img
+            src="img/logo.png"
+            alt=""
+            class="marca__logo"
+            width="42"
+            height="42"
+          >
+
+          <span class="marca__texto">
+            Tecnología y Sociedad
+          </span>
+
+        </a>
+
+        <p>
+          Magalí Gómez · 4.º año · Orientación Informática
+        </p>
+
+      </div>
+
+
+      <div class="pie__enlaces">
+
+        <a href="#contenido">
+          Volver al inicio ↑
+        </a>
+
+        <a href="conclusiones.html">
+          Ver referencias ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

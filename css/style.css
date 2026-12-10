@@ -1,0 +1,2485 @@
+
+/* =========================================================
+   TECNOLOGÍA Y SOCIEDAD
+   Diseño editorial · Accesibilidad · Responsive
+
+   PALETA
+   Azul noche:    #14213D
+   Turquesa:      #0A6B67
+   Ámbar:         #FCA311
+   Crema:         #FFF8EC
+   Coral oscuro:  #B4380B
+   Blanco:        #FFFFFF
+
+   TIPOGRAFÍAS
+   Títulos:       Fraunces
+   Subtítulos:    Montserrat
+   Texto:         Atkinson Hyperlegible
+   Referencias:   IBM Plex Mono
+   ========================================================= */
+
+
+/* =========================================================
+   1. VARIABLES
+   ========================================================= */
+
+:root {
+
+  --azul: #14213D;
+  --turquesa: #0A6B67;
+  --ambar: #FCA311;
+  --crema: #FFF8EC;
+  --coral: #B4380B;
+  --blanco: #FFFFFF;
+
+  --fondo: var(--crema);
+  --texto: var(--azul);
+  --tarjeta: var(--blanco);
+  --enlace: var(--turquesa);
+  --cab-fondo: var(--azul);
+  --cab-texto: var(--crema);
+  --borde: #E9E1D3;
+
+  --f-titulo: "Fraunces", Georgia, serif;
+  --f-sub: "Montserrat", Arial, sans-serif;
+  --f-texto: "Atkinson Hyperlegible", Verdana, sans-serif;
+  --f-ref: "IBM Plex Mono", Consolas, monospace;
+
+  --radio: 8px;
+
+  --sombra: 0 5px 18px rgba(20, 33, 61, .045);
+
+}
+
+
+/* =========================================================
+   2. MODO ALTO CONTRASTE
+   ========================================================= */
+
+html[data-contraste="alto"] {
+
+  --fondo: #000000;
+  --texto: #FFFFFF;
+  --tarjeta: #000000;
+  --enlace: #FFE16A;
+  --cab-fondo: #000000;
+  --cab-texto: #FFFFFF;
+  --borde: #FFFFFF;
+
+}
+
+
+/* =========================================================
+   3. CONFIGURACIÓN GENERAL
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+
+  font-size: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+
+}
+
+body {
+
+  margin: 0;
+
+  background: var(--fondo);
+  color: var(--texto);
+
+  font-family: var(--f-texto);
+  font-size: 1rem;
+  line-height: 1.7;
+
+}
+
+img,
+svg {
+
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+}
+
+p,
+li {
+  max-width: 70ch;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: var(--enlace);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+
+  font-family: var(--f-titulo);
+  line-height: 1.2;
+
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.contenedor {
+
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+
+}
+
+
+/* =========================================================
+   ELEMENTOS COMPLEMENTARIOS DE LAS PÁGINAS INTERNAS
+   ========================================================= */
+
+/* Listas */
+
+.seccion > ul,
+.seccion > ol {
+  padding-left: 1.5rem;
+  color: var(--texto);
+}
+
+.seccion > ul li,
+.seccion > ol li {
+  margin-bottom: .55rem;
+  padding-left: .25rem;
+}
+
+.seccion > ul li::marker {
+  color: var(--turquesa);
+}
+
+
+/* Tablas */
+
+.tabla-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--borde);
+  border-radius: 7px;
+  background: var(--tarjeta);
+}
+
+.tabla-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tabla-scroll caption {
+  padding: 1rem;
+  font-family: var(--f-sub);
+  font-size: .8rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.tabla-scroll th {
+  background: var(--azul);
+  color: var(--blanco);
+  font-family: var(--f-sub);
+  font-size: .8rem;
+}
+
+.tabla-scroll th,
+.tabla-scroll td {
+  padding: 1rem;
+  border: 1px solid var(--borde);
+  vertical-align: top;
+}
+
+.tabla-scroll td {
+  font-size: .85rem;
+}
+
+html[data-contraste="alto"] .tabla-scroll th {
+  background: #000;
+  color: #FFE16A;
+  border-color: #FFF;
+}
+
+
+/* Figuras e imágenes */
+
+.portada__figura img {
+  max-width: 100%;
+  height: auto;
+}
+
+.portada__figura figcaption {
+  line-height: 1.5;
+}
+
+
+/* Referencias */
+
+.referencias {
+  margin-top: 2rem;
+  padding: 1.3rem;
+  border: 1px solid var(--borde);
+  border-radius: 7px;
+  background: var(--tarjeta);
+}
+
+.referencias h3 {
+  font-size: 1.15rem;
+}
+
+.referencias p,
+.referencias li {
+  font-size: .85rem;
+}
+
+.referencias a {
+  font-weight: 700;
+}
+
+
+/* Conclusión */
+
+.conclusion {
+  margin-top: 2rem;
+  padding: 1.2rem 1.4rem;
+  border-left: 3px solid var(--ambar);
+  background: rgba(252, 163, 17, .08);
+}
+
+.conclusion p:last-child {
+  margin-bottom: 0;
+  font-family: var(--f-titulo);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+
+/* Modo alto contraste */
+
+html[data-contraste="alto"] .referencias,
+html[data-contraste="alto"] .conclusion {
+  background: #000;
+  border-color: #FFF;
+}
+
+html[data-contraste="alto"] .conclusion p {
+  color: #FFF;
+}
+
+
+
+/* =========================================================
+   4. FOCO DE TECLADO
+   ========================================================= */
+
+:focus-visible {
+
+  outline: 3px solid var(--ambar);
+  outline-offset: 4px;
+  border-radius: 4px;
+
+}
+
+html[data-contraste="alto"] :focus-visible {
+
+  outline-color: #FFE16A;
+  outline-width: 4px;
+
+}
+
+
+/* =========================================================
+   5. ENLACE SALTAR CONTENIDO
+   ========================================================= */
+
+.salto {
+
+  position: absolute;
+  z-index: 1000;
+
+  top: -100px;
+  left: 1rem;
+
+  padding: .8rem 1.2rem;
+
+  background: var(--ambar);
+  color: var(--azul);
+
+  font-weight: 700;
+  text-decoration: none;
+
+}
+
+.salto:focus {
+  top: 0;
+}
+
+
+/* =========================================================
+   6. CABECERA
+   ========================================================= */
+
+.cabecera {
+
+  background: var(--cab-fondo);
+  color: var(--cab-texto);
+
+  border-bottom: 1px solid rgba(255,255,255,.1);
+
+}
+
+.cabecera__fila {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 68px;
+
+  gap: 1rem;
+
+}
+
+
+/* Marca y logo */
+
+.marca {
+
+  display: flex;
+  align-items: center;
+
+  gap: .65rem;
+
+  color: var(--cab-texto);
+  text-decoration: none;
+
+}
+
+.marca__logo {
+
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+
+  border-radius: 5px;
+
+}
+
+.marca__texto {
+
+  font-family: var(--f-titulo);
+  font-size: 1.05rem;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+}
+
+
+/* Herramientas de accesibilidad */
+
+.herramientas {
+
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+
+}
+
+.herramientas__titulo {
+
+  margin-right: .4rem;
+
+  font-size: .72rem;
+  color: #D3D9E3;
+
+}
+
+.herramientas button {
+
+  min-width: 2rem;
+  min-height: 2rem;
+
+  padding: .3rem .55rem;
+
+  border: 1px solid #788399;
+  border-radius: 5px;
+
+  background: transparent;
+  color: var(--cab-texto);
+
+  font-family: var(--f-texto);
+  font-size: .75rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: background .2s ease;
+
+}
+
+.herramientas button:hover {
+
+  background: rgba(255,255,255,.15);
+
+}
+
+.herramientas button[aria-pressed="true"] {
+
+  background: var(--ambar);
+  color: var(--azul);
+  border-color: var(--ambar);
+
+}
+
+
+/* Botón menú móvil */
+
+.menu-boton {
+
+  display: none;
+
+  padding: .5rem .8rem;
+
+  border: 1px solid var(--cab-texto);
+  border-radius: 5px;
+
+  background: transparent;
+  color: var(--cab-texto);
+
+  cursor: pointer;
+
+}
+
+
+/* =========================================================
+   7. MENÚ PRINCIPAL
+   ========================================================= */
+
+.menu {
+
+  border-top: 1px solid rgba(255,255,255,.08);
+
+}
+
+.menu ul {
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  gap: .3rem;
+
+  margin: 0;
+  padding: .45rem 0;
+
+  list-style: none;
+
+}
+
+.menu a {
+
+  display: block;
+
+  padding: .5rem .7rem;
+
+  color: #C9D0DC;
+
+  font-family: var(--f-sub);
+  font-size: .68rem;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  border-bottom: 2px solid transparent;
+
+  transition: color .2s ease, border-color .2s ease;
+
+}
+
+.menu a:hover {
+
+  color: var(--blanco);
+
+}
+
+.menu a[aria-current="page"] {
+
+  color: var(--ambar);
+  border-bottom-color: var(--ambar);
+
+}
+
+html[data-contraste="alto"] .menu a {
+  color: #FFFFFF;
+}
+
+html[data-contraste="alto"] .menu a[aria-current="page"] {
+  color: #FFE16A;
+}
+
+
+/* =========================================================
+   8. PORTADA
+   ========================================================= */
+
+.portada {
+
+  padding: 3.5rem 0 3.8rem;
+
+  background: var(--azul);
+  color: var(--crema);
+
+}
+
+html[data-contraste="alto"] .portada {
+
+  background: #000000;
+  border-bottom: 1px solid #FFFFFF;
+
+}
+
+.portada__grid {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 3rem;
+
+}
+
+.portada__texto {
+  min-width: 0;
+}
+
+.sobrelinea {
+
+  display: flex;
+  align-items: center;
+
+  gap: .6rem;
+
+  margin-bottom: .8rem;
+
+  color: var(--turquesa);
+
+  font-family: var(--f-ref);
+  font-size: .67rem;
+  font-weight: 500;
+
+  letter-spacing: .1em;
+  text-transform: uppercase;
+
+}
+
+.sobrelinea::before {
+
+  content: "";
+
+  display: inline-block;
+
+  width: 22px;
+  height: 1px;
+
+  background: currentColor;
+
+}
+
+.sobrelinea--clara {
+  color: var(--ambar);
+}
+
+.portada h1 {
+
+  max-width: 9ch;
+
+  margin-bottom: 1rem;
+
+  color: var(--crema);
+
+  font-size: clamp(2.7rem, 5vw, 4.3rem);
+  font-weight: 800;
+
+  letter-spacing: -.035em;
+
+}
+
+.portada h1 em {
+
+  color: var(--ambar);
+  font-weight: 500;
+
+}
+
+.bajada {
+
+  max-width: 48ch;
+
+  margin-bottom: 1.5rem;
+
+  color: #CDD4DF;
+
+  font-size: 1rem;
+  line-height: 1.7;
+
+}
+
+
+/* Acciones de portada */
+
+.portada__acciones {
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 1rem 1.5rem;
+
+}
+
+.boton {
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: .7rem;
+
+  min-height: 42px;
+
+  padding: .65rem 1.2rem;
+
+  border-radius: 5px;
+
+  font-family: var(--f-sub);
+  font-size: .75rem;
+  font-weight: 800;
+
+  text-decoration: none;
+
+}
+
+.boton--principal {
+
+  background: var(--ambar);
+  color: var(--azul);
+
+}
+
+.boton--principal:hover {
+
+  background: var(--crema);
+  color: var(--azul);
+
+}
+
+.enlace-portada {
+
+  color: var(--ambar);
+
+  font-size: .8rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+}
+
+.enlace-portada:hover {
+  color: var(--crema);
+}
+
+.portada__nota {
+
+  margin: 1.5rem 0 0;
+
+  color: #AEB8C8;
+
+  font-family: var(--f-ref);
+  font-size: .62rem;
+
+}
+
+
+/* Imagen principal */
+
+.portada__figura {
+
+  margin: 0;
+
+  padding: .5rem;
+
+}
+
+.portada__figura img {
+
+  width: 100%;
+  max-width: 480px;
+
+  margin-inline: auto;
+
+  object-fit: contain;
+
+}
+
+.portada__figura figcaption {
+
+  margin-top: .8rem;
+
+  color: #AEB8C8;
+
+  font-family: var(--f-ref);
+  font-size: .58rem;
+
+  text-align: center;
+
+}
+
+
+/* =========================================================
+   9. CONTENIDO PRINCIPAL
+   ========================================================= */
+
+.contenido-principal {
+  padding-top: 0;
+}
+
+
+/* =========================================================
+   10. ÍNDICE SECUNDARIO
+   ========================================================= */
+
+.indice {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  min-height: 62px;
+
+  border-bottom: 1px solid var(--borde);
+
+}
+
+.indice__titulo {
+
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+
+  color: #72776F;
+
+  font-size: .7rem;
+  text-transform: uppercase;
+
+}
+
+.indice ul {
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 1.2rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+}
+
+.indice a {
+
+  color: var(--turquesa);
+
+  font-size: .72rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+}
+
+.indice a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   11. SECCIONES GENERALES
+   ========================================================= */
+
+.seccion {
+
+  padding: 3rem 0;
+
+  border-bottom: 1px solid var(--borde);
+
+}
+
+.seccion__encabezado {
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  margin-bottom: 1.5rem;
+
+}
+
+.seccion__encabezado h2 {
+
+  margin-bottom: .35rem;
+
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+
+}
+
+.seccion__descripcion {
+
+  margin: 0;
+
+  color: #77756F;
+
+  font-size: .9rem;
+
+}
+
+.contador {
+
+  color: #77756F;
+
+  font-family: var(--f-ref);
+  font-size: .62rem;
+
+  white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   12. TARJETAS DE CONTENIDOS
+   ========================================================= */
+
+.tarjetas {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: .9rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+}
+
+.tarjetas li {
+  min-width: 0;
+}
+
+.tarjeta {
+
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+  min-height: 210px;
+
+  padding: 1.15rem;
+
+  border: 1px solid var(--borde);
+  border-radius: 7px;
+
+  background: var(--tarjeta);
+  color: var(--texto);
+
+  text-decoration: none;
+
+  box-shadow: var(--sombra);
+
+  transition:
+    transform .2s ease,
+    border-color .2s ease,
+    box-shadow .2s ease;
+
+}
+
+.tarjeta:hover {
+
+  transform: translateY(-3px);
+
+  border-color: var(--turquesa);
+
+  box-shadow: 0 8px 20px rgba(20, 33, 61, .08);
+
+}
+
+
+/* Parte superior de la tarjeta */
+
+.tarjeta__superior {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: .9rem;
+
+}
+
+.tarjeta__numero {
+
+  color: var(--turquesa);
+
+  font-family: var(--f-ref);
+  font-size: 1rem;
+  font-weight: 500;
+
+}
+
+.tarjeta__icono {
+
+  display: grid;
+
+  width: 2rem;
+  height: 2rem;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #E2F2EF;
+  color: var(--turquesa);
+
+  font-size: 1.1rem;
+
+}
+
+html[data-contraste="alto"] .tarjeta__icono {
+  background: #000000;
+  border: 1px solid #FFE16A;
+  color: #FFE16A;
+}
+
+
+/* Contenido de las tarjetas */
+
+.tarjeta__categoria {
+
+  margin-bottom: .35rem;
+
+  color: var(--coral);
+
+  font-family: var(--f-ref);
+  font-size: .57rem;
+
+  letter-spacing: .07em;
+  text-transform: uppercase;
+
+}
+
+.tarjeta h3 {
+
+  margin-bottom: .5rem;
+
+  color: var(--azul);
+
+  font-size: 1.05rem;
+  font-weight: 700;
+
+}
+
+.tarjeta p {
+
+  margin-bottom: 1rem;
+
+  color: #64645F;
+
+  font-size: .82rem;
+  line-height: 1.6;
+
+}
+
+html[data-contraste="alto"] .tarjeta h3,
+html[data-contraste="alto"] .tarjeta p {
+  color: #FFFFFF;
+}
+
+
+/* Enlace de tarjeta */
+
+.tarjeta__enlace {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: .5rem;
+
+  margin-top: auto;
+  padding-top: .7rem;
+
+  border-top: 1px solid var(--borde);
+
+  color: var(--turquesa);
+
+  font-size: .73rem;
+  font-weight: 700;
+
+}
+
+html[data-contraste="alto"] .tarjeta__enlace {
+  color: #FFE16A;
+}
+
+
+/* =========================================================
+   13. TARJETA FINAL DE CONCLUSIONES
+   ========================================================= */
+
+.tarjeta-final {
+
+  display: grid;
+
+  grid-template-columns: auto 1fr auto;
+
+  align-items: center;
+
+  gap: 1rem;
+
+  margin-top: .9rem;
+
+  padding: 1.2rem 1.4rem;
+
+  border: 1px solid var(--azul);
+  border-radius: 7px;
+
+  background: var(--azul);
+  color: var(--crema);
+
+  text-decoration: none;
+
+  transition: background .2s ease;
+
+}
+
+.tarjeta-final:hover {
+  background: #203454;
+}
+
+.tarjeta-final__numero {
+
+  color: var(--ambar);
+
+  font-family: var(--f-ref);
+  font-size: 1rem;
+
+}
+
+.tarjeta-final__contenido h3 {
+
+  margin: 0 0 .25rem;
+
+  color: var(--crema);
+
+  font-size: 1.15rem;
+
+}
+
+.tarjeta-final__contenido p {
+
+  margin: 0;
+
+  color: #C7CED9;
+
+  font-size: .8rem;
+
+}
+
+.tarjeta-final__enlace {
+
+  color: var(--ambar);
+
+  font-size: .75rem;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+}
+
+html[data-contraste="alto"] .tarjeta-final {
+  background: #000000;
+  border: 1px solid #FFFFFF;
+}
+
+
+/* =========================================================
+   14. PRESENTACIÓN DEL PROYECTO
+   ========================================================= */
+
+.seccion--proyecto {
+
+  display: grid;
+
+  grid-template-columns: .8fr 1.2fr;
+
+  gap: 3rem;
+
+  padding: 3.5rem 0;
+
+}
+
+.proyecto__titulo h2 {
+
+  max-width: 13ch;
+
+  margin: 0;
+
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+
+}
+
+.proyecto__contenido > p {
+
+  color: #65645E;
+
+  font-size: .85rem;
+
+}
+
+.proyecto__contenido > p:first-child {
+  margin-top: 0;
+}
+
+.proyecto__destacado {
+
+  color: var(--azul) !important;
+
+  font-family: var(--f-titulo);
+  font-size: 1.4rem !important;
+
+  line-height: 1.5;
+
+}
+
+html[data-contraste="alto"] .proyecto__contenido > p {
+  color: #FFFFFF;
+}
+
+
+/* Propósito */
+
+.proposito {
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: .8rem;
+
+  margin-top: 1.3rem;
+  padding: .4rem 0 .4rem .9rem;
+
+  border-left: 3px solid var(--ambar);
+
+}
+
+.proposito__icono {
+
+  color: var(--turquesa);
+
+  font-size: 1.3rem;
+
+}
+
+.proposito h3 {
+
+  margin: 0 0 .35rem;
+
+  font-family: var(--f-sub);
+  font-size: .8rem;
+
+}
+
+.proposito p {
+
+  margin: 0;
+
+  color: #686760;
+
+  font-size: .78rem;
+
+}
+
+html[data-contraste="alto"] .proposito p {
+  color: #FFFFFF;
+}
+
+
+/* =========================================================
+   15. ACCESIBILIDAD DESPLEGABLE
+   ========================================================= */
+
+.accesibilidad {
+
+  padding: 1.4rem 0;
+
+  border-top: 1px solid var(--borde);
+  border-bottom: 1px solid var(--borde);
+
+}
+
+.accesibilidad__desplegable {
+  width: 100%;
+}
+
+.accesibilidad summary {
+
+  display: flex;
+  align-items: center;
+
+  gap: 1rem;
+
+  padding: .5rem 0;
+
+  cursor: pointer;
+
+  list-style: none;
+
+}
+
+.accesibilidad summary::-webkit-details-marker {
+  display: none;
+}
+
+.accesibilidad__icono {
+
+  color: var(--turquesa);
+
+  font-size: 1.5rem;
+
+}
+
+.accesibilidad__texto {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: .15rem;
+
+}
+
+.accesibilidad__texto strong {
+
+  font-family: var(--f-titulo);
+  font-size: 1.1rem;
+
+}
+
+.accesibilidad__texto small {
+
+  color: #77756F;
+
+  font-size: .75rem;
+
+}
+
+.accesibilidad__flecha {
+
+  margin-left: auto;
+
+  color: var(--turquesa);
+
+  font-size: 1.3rem;
+
+  transition: transform .2s ease;
+
+}
+
+.accesibilidad details[open] .accesibilidad__flecha {
+  transform: rotate(180deg);
+}
+
+.accesibilidad__contenido {
+
+  max-width: 800px;
+
+  padding: 1rem 0 0 2.5rem;
+
+  font-size: .85rem;
+
+}
+
+.accesibilidad__contenido ul {
+
+  padding-left: 1.2rem;
+
+}
+
+.accesibilidad__contenido li {
+
+  margin-bottom: .6rem;
+
+}
+
+.accesibilidad__contenido li::marker {
+  color: var(--turquesa);
+}
+
+html[data-contraste="alto"] .accesibilidad__texto small {
+  color: #FFFFFF;
+}
+
+
+/* =========================================================
+   16. NAVEGACIÓN SIGUIENTE
+   ========================================================= */
+
+.pager {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  padding: 2rem 0;
+
+}
+
+.pager .sobrelinea {
+
+  margin-bottom: .3rem;
+
+  font-size: .6rem;
+
+}
+
+.pager h2 {
+
+  margin: 0;
+
+  font-size: 1.2rem;
+
+}
+
+.pager__siguiente {
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: .7rem;
+
+  padding: .8rem 1rem;
+
+  border: 1px solid var(--borde);
+  border-radius: 5px;
+
+  color: var(--turquesa);
+
+  font-size: .78rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+}
+
+.pager__siguiente:hover {
+
+  border-color: var(--turquesa);
+  background: var(--tarjeta);
+
+}
+
+
+/* =========================================================
+   17. PIE DE PÁGINA
+   ========================================================= */
+
+.pie {
+
+  padding: 1.5rem 0;
+
+  background: var(--azul);
+  color: var(--crema);
+
+}
+
+html[data-contraste="alto"] .pie {
+
+  background: #000000;
+  border-top: 1px solid #FFFFFF;
+
+}
+
+.pie__contenido {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 2rem;
+
+}
+
+.marca--pie {
+  margin-bottom: .5rem;
+}
+
+.pie__marca > p {
+
+  margin: 0;
+
+  color: #C5CEDB;
+
+  font-size: .7rem;
+
+}
+
+.pie__enlaces {
+
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 1.5rem;
+
+}
+
+.pie__enlaces a {
+
+  color: var(--ambar);
+
+  font-size: .72rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+}
+
+.pie__enlaces a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   18. TABLET
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+  .portada__grid {
+    gap: 1.5rem;
+  }
+
+  .menu ul {
+    gap: .1rem;
+  }
+
+  .menu a {
+    padding-inline: .45rem;
+    font-size: .64rem;
+  }
+
+  .tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   19. MÓVILES
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .contenedor {
+    width: min(100% - 1.5rem, 1100px);
+  }
+
+
+  /* Cabecera */
+
+  .cabecera__fila {
+    flex-wrap: wrap;
+    padding: .7rem 0;
+  }
+
+  .marca__logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .marca__texto {
+    font-size: .95rem;
+  }
+
+  .menu-boton {
+    display: block;
+  }
+
+  .herramientas {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .herramientas__titulo {
+    width: 100%;
+  }
+
+
+  /* Menú móvil */
+
+  .menu {
+    display: none;
+    width: 100%;
+  }
+
+  .menu.abierto {
+    display: block;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: .5rem 0 1rem;
+  }
+
+  .menu a {
+    padding: .7rem .5rem;
+    font-size: .85rem;
+  }
+
+
+  /* Portada */
+
+  .portada {
+    padding: 2.8rem 0;
+  }
+
+  .portada__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .portada h1 {
+    font-size: clamp(2.6rem, 12vw, 3.7rem);
+  }
+
+  .portada__figura {
+    max-width: 480px;
+    margin-inline: auto;
+  }
+
+
+  /* Índice */
+
+  .indice {
+    align-items: flex-start;
+    flex-direction: column;
+
+    padding: 1rem 0;
+  }
+
+  .indice ul {
+    gap: .8rem;
+  }
+
+
+  /* Secciones */
+
+  .seccion {
+    padding: 2.5rem 0;
+  }
+
+  .seccion__encabezado {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contador {
+    margin-top: -.8rem;
+  }
+
+
+  /* Tarjetas */
+
+  .tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta {
+    min-height: 190px;
+  }
+
+  .tarjeta-final {
+    grid-template-columns: auto 1fr;
+  }
+
+  .tarjeta-final__enlace {
+    grid-column: 2;
+  }
+
+
+  /* Proyecto */
+
+  .seccion--proyecto {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .proyecto__titulo h2 {
+    max-width: none;
+  }
+
+
+  /* Accesibilidad */
+
+  .accesibilidad__contenido {
+    padding-left: .5rem;
+  }
+
+  .accesibilidad__texto strong {
+    font-size: .95rem;
+  }
+
+  .accesibilidad__texto small {
+    font-size: .7rem;
+  }
+
+
+  /* Navegación */
+
+  .pager {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pager__siguiente {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+
+  /* Pie */
+
+  .pie__contenido {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+}
+
+
+/* =========================================================
+   20. PANTALLAS MUY PEQUEÑAS
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+  .herramientas button {
+    min-width: 2.2rem;
+    padding-inline: .4rem;
+  }
+
+  .herramientas__titulo {
+    font-size: .68rem;
+  }
+
+  .portada__acciones {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tarjeta-final {
+    gap: .6rem;
+    padding: 1rem;
+  }
+
+}
+
+
+/* =========================================================
+   21. MOVIMIENTO REDUCIDO
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+
+  }
+
+}
+
+
+/* =========================================================
+   22. IMPRESIÓN
+   ========================================================= */
+
+@media print {
+
+  .cabecera,
+  .pager,
+  .portada__acciones,
+  .herramientas,
+  .salto {
+    display: none !important;
+  }
+
+  body,
+  .portada,
+  .pie {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .portada h1,
+  .bajada,
+  .pie p {
+    color: #000000 !important;
+  }
+
+  .tarjeta,
+  .tarjeta-final,
+  .proposito {
+    break-inside: avoid;
+  }
+
+}
+
+
+
+/* =========================================================
+   TARJETAS DE COMPETENCIAS DIGITALES
+   ========================================================= */
+
+#areas .tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+
+#areas .tarjeta {
+  min-width: 0;
+  height: 100%;
+}
+
+#areas .tarjeta__encabezado {
+  display: flex;
+  align-items: flex-start;
+  gap: .8rem;
+  min-width: 0;
+  margin-bottom: .8rem;
+}
+
+#areas .tarjeta__encabezado > div {
+  min-width: 0;
+}
+
+#areas .tarjeta__num {
+  display: grid;
+  flex: 0 0 2.2rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  place-items: center;
+  border: 1px solid var(--borde);
+  border-radius: 50%;
+  background: #E2F2EF;
+  color: var(--turquesa);
+  font-family: var(--f-ref);
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+#areas .tarjeta .sobrelinea {
+  margin-top: .15rem;
+  margin-bottom: .35rem;
+  font-size: .65rem;
+}
+
+#areas .tarjeta h3 {
+  margin: 0;
+  line-height: 1.4;
+}
+
+#areas .tarjeta p:last-child {
+  margin-bottom: 0;
+}
+
+.video-responsive {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 1.5rem 0;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--azul);
+  box-shadow: var(--sombra);
+}
+
+.video-responsive iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Adaptación a tabletas */
+
+@media (max-width: 850px) {
+  #areas .tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 550px) {
+  #areas .tarjetas {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================================
+   CIBERCIUDADANÍA
+   ========================================================= */
+
+/* Tarjetas de contenidos */
+
+#que-es .tarjetas,
+#estado .tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+
+#que-es .tarjeta,
+#estado .tarjeta {
+  min-width: 0;
+  height: 100%;
+}
+
+/* Tres tarjetas para herramientas del Estado */
+
+#estado .tarjetas {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Presentación de Ciudadanía Cerca */
+
+.propuesta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  margin: 2rem 0;
+  background: var(--azul-noche, #14213D);
+  color: #FFF8EC;
+  border-radius: 12px;
+}
+
+.propuesta__contenido h3 {
+  font-family: var(--f-titulo);
+  font-size: 1.8rem;
+  line-height: 1.3;
+  margin: 1rem 0;
+  color: #FFF8EC;
+}
+
+.propuesta__contenido p:last-child {
+  color: #CDD4DF;
+}
+
+.propuesta__caracteristicas {
+  display: grid;
+  gap: 1rem;
+}
+
+.propuesta__caracteristicas > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.propuesta__caracteristicas > div:last-child {
+  border-bottom: none;
+}
+
+.propuesta__caracteristicas span {
+  color: #FCA311;
+  font-family: var(--f-mono);
+  font-size: .85rem;
+}
+
+.propuesta__caracteristicas p {
+  margin: 0;
+  color: #CDD4DF;
+  font-size: .9rem;
+}
+
+.propuesta__caracteristicas strong {
+  display: block;
+  color: #FFF8EC;
+  margin-bottom: .3rem;
+}
+
+/* Adaptación a tabletas */
+
+@media (max-width: 850px) {
+
+  #estado .tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .propuesta {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 550px) {
+
+  #que-es .tarjetas,
+  #estado .tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .propuesta {
+    padding: 1.25rem;
+  }
+
+}
+
+
+/* =========================================================
+   INFORMACIÓN Y COMUNICACIÓN
+   ========================================================= */
+
+/* Tarjetas de pasos y contenidos */
+
+.tarjetas--pasos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+
+.tarjetas--pasos .tarjeta {
+  min-width: 0;
+  height: 100%;
+}
+
+
+/* Infografía */
+
+.imagen {
+  margin: 2rem 0;
+}
+
+.imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.imagen figcaption {
+  margin-top: .75rem;
+  color: #687080;
+  font-size: .85rem;
+}
+
+
+/* Acordeones de marketing */
+
+.acordeones {
+  display: grid;
+  gap: .75rem;
+  margin: 1.5rem 0;
+}
+
+.acordeones details {
+  background: #FFF;
+  border: 1px solid #E8E2D6;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.acordeones summary {
+  position: relative;
+  padding: 1.1rem 3rem 1.1rem 1.25rem;
+  cursor: pointer;
+  font-weight: 700;
+  color: #14213D;
+  list-style: none;
+}
+
+.acordeones summary::-webkit-details-marker {
+  display: none;
+}
+
+.acordeones summary::after {
+  content: "+";
+  position: absolute;
+  right: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #0A6B67;
+  font-size: 1.3rem;
+}
+
+.acordeones details[open] summary::after {
+  content: "−";
+}
+
+.acordeones details p {
+  padding: 0 1.25rem 1.25rem;
+  margin: 0;
+}
+
+
+/* Tabla responsive */
+
+.tabla-scroll {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-radius: 10px;
+  border: 1px solid #E8E2D6;
+}
+
+.tabla-scroll table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  background: #FFF;
+}
+
+.tabla-scroll caption {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 700;
+  color: #14213D;
+  background: #FFF8EC;
+}
+
+.tabla-scroll th,
+.tabla-scroll td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #E8E2D6;
+  vertical-align: top;
+}
+
+.tabla-scroll thead th {
+  background: #14213D;
+  color: #FFF8EC;
+}
+
+.tabla-scroll tbody th {
+  color: #0A6B67;
+}
+
+
+/* Enlaces y foco visible */
+
+.acordeones summary:focus-visible,
+.tabla-scroll:focus-visible {
+  outline: 3px solid #FCA311;
+  outline-offset: 4px;
+}
+
+
+/* Adaptación a tabletas */
+
+@media (max-width: 850px) {
+
+  .tarjetas--pasos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* Adaptación a celulares */
+
+@media (max-width: 550px) {
+
+  .tarjetas--pasos {
+    grid-template-columns: 1fr;
+  }
+
+  .acordeones summary {
+    padding: 1rem 2.5rem 1rem 1rem;
+  }
+
+}
+
+
+/* =========================================================
+   AJUSTES DE ESPACIADO - INFORMACION.HTML
+   ========================================================= */
+
+/* Separación entre títulos y contenido */
+
+.seccion h2 {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.seccion h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Separar títulos de imágenes y cuadros anteriores */
+
+.seccion figure + h3,
+.seccion .imagen + h3,
+.seccion .tabla-scroll + h3,
+.seccion .tarjetas + h3,
+.seccion .proposito + h3,
+.seccion .conclusion + h3 {
+  margin-top: 2.5rem;
+}
+
+/* Evitar que las imágenes queden pegadas al contenido */
+
+.imagen {
+  margin-block: 2rem 2.5rem;
+}
+
+.imagen--infodemia {
+  width: min(100%, 600px);
+  margin-inline: auto;
+}
+
+/* Separación de las tablas */
+
+.tabla-scroll {
+  margin-block: 2rem 2.5rem;
+}
+
+/* Separación de las tarjetas */
+
+.seccion .tarjetas {
+  margin-block: 1.5rem 2rem;
+}
+
+/* Separación de los cuadros destacados */
+
+.proposito {
+  margin-block: 2rem;
+}
+
+/* Acordeones */
+
+.acordeones {
+  margin-block: 1.5rem 2.5rem;
+}
+
+/* Conclusiones */
+
+.conclusion {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+}
+
+/* =========================================================
+   PORTADA
+   ========================================================= */
+
+.portada__figura {
+  padding: 2rem;
+}
+
+.portada__figura-titulo {
+  font-family: var(--f-titulo);
+  font-size: 1.8rem;
+  line-height: 1.4;
+  margin-block: 1.5rem;
+}
+
+.portada__figura-texto {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-top: 1rem;
+}
+
+/* =========================================================
+   MODO ALTO CONTRASTE
+   ========================================================= */
+
+html[data-contraste="alto"] .portada__figura,
+html[data-contraste="alto"] .proposito,
+html[data-contraste="alto"] .tarjeta,
+html[data-contraste="alto"] .acordeones details,
+html[data-contraste="alto"] .conclusion {
+  background: #000 !important;
+  color: #FFF !important;
+  border: 2px solid #FFF !important;
+}
+
+/* Todos los textos dentro de los cuadros */
+
+html[data-contraste="alto"] .portada__figura p,
+html[data-contraste="alto"] .proposito p,
+html[data-contraste="alto"] .proposito h3,
+html[data-contraste="alto"] .tarjeta p,
+html[data-contraste="alto"] .tarjeta h3,
+html[data-contraste="alto"] .tarjeta .sobrelinea,
+html[data-contraste="alto"] .conclusion p {
+  color: #FFF !important;
+}
+
+/* Títulos y textos de acordeones */
+
+html[data-contraste="alto"] .acordeones summary,
+html[data-contraste="alto"] .acordeones details p {
+  background: #000 !important;
+  color: #FFF !important;
+}
+
+/* Indicadores de acordeones */
+
+html[data-contraste="alto"] .acordeones summary::after {
+  color: #FFE16A !important;
+}
+
+/* Enlaces */
+
+html[data-contraste="alto"] .seccion a,
+html[data-contraste="alto"] .portada__figura a {
+  color: #FFE16A !important;
+}
+
+/* Números de las tarjetas */
+
+html[data-contraste="alto"] .tarjeta__num {
+  color: #FFE16A !important;
+  background: #000 !important;
+  border-color: #FFE16A !important;
+}
+
+html[data-contraste="alto"] #areas .tarjeta__num {
+  color: #FFE16A !important;
+  background: #000 !important;
+  border: 1px solid #FFE16A !important;
+}
+
+html[data-contraste="alto"] .video-responsive {
+  border: 2px solid #FFF;
+  background: #000;
+}
+
+/* Tablas */
+
+html[data-contraste="alto"] .tabla-scroll table,
+html[data-contraste="alto"] .tabla-scroll tbody,
+html[data-contraste="alto"] .tabla-scroll tr,
+html[data-contraste="alto"] .tabla-scroll td,
+html[data-contraste="alto"] .tabla-scroll tbody th {
+  background: #000 !important;
+  color: #FFF !important;
+  border-color: #FFF !important;
+}
+
+html[data-contraste="alto"] .tabla-scroll caption {
+  background: #000 !important;
+  color: #FFE16A !important;
+}
+
+html[data-contraste="alto"] .tabla-scroll thead th {
+  background: #000 !important;
+  color: #FFE16A !important;
+  border-color: #FFF !important;
+}
+
+/* Figuras y descripciones */
+
+html[data-contraste="alto"] .imagen figcaption {
+  color: #FFF !important;
+}
+
+/* Foco visible */
+
+html[data-contraste="alto"] a:focus-visible,
+html[data-contraste="alto"] button:focus-visible,
+html[data-contraste="alto"] summary:focus-visible {
+  outline: 3px solid #FFE16A !important;
+  outline-offset: 4px;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .portada__figura {
+    padding: 1.25rem;
+  }
+
+  .portada__figura-titulo {
+    font-size: 1.5rem;
+  }
+
+  .seccion h3 {
+    margin-top: 1.5rem;
+  }
+
+  .seccion figure + h3,
+  .seccion .tabla-scroll + h3 {
+    margin-top: 2rem;
+  }
+
+}
+
+/* Avisos y recuadros informativos */
+.nota,
+.importante,
+.reflexion,
+.recorda,
+.proposito {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 2rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--borde);
+  border-left: 3px solid var(--ambar);
+  border-radius: 7px;
+  background: var(--tarjeta);
+  box-shadow: var(--sombra);
+}
+
+.nota strong,
+.importante strong,
+.reflexion strong,
+.recorda strong,
+.proposito h3 {
+  flex-shrink: 0;
+  width: 10rem;
+  margin: 0;
+  color: var(--turquesa);
+  font-family: var(--f-sub);
+  font-size: .78rem;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.nota p,
+.importante p,
+.reflexion p,
+.recorda p,
+.proposito p {
+  margin: 0;
+  flex: 1;
+  color: #64645F;
+  font-size: .82rem;
+  line-height: 1.6;
+}
+
+.proposito > div {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.proposito__icono {
+  flex-shrink: 0;
+}
+
+/* En pantallas pequeñas, permitir que el texto se acomode */
+@media (max-width: 600px) {
+  .nota,
+  .importante,
+  .reflexion,
+  .recorda,
+  .proposito {
+    align-items: flex-start;
+    gap: .7rem;
+    padding: .9rem;
+  }
+
+  .nota strong,
+  .importante strong,
+  .reflexion strong,
+  .recorda strong,
+  .proposito h3 {
+    width: 8rem;
+  }
+
+  .proposito > div {
+    align-items: flex-start;
+    gap: .7rem;
+  }
+}

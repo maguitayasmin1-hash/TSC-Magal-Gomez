@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Protección digital, diseño web e IA | Tecnología y Sociedad</title>
+  <meta name="description" content="Cómo cuidar dispositivos y datos, qué hace falta para diseñar un sitio accesible y qué desafíos éticos plantea la inteligencia artificial.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+
+<body>
+
+<a class="salto" href="#contenido">Saltar al contenido principal</a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <div class="cabecera__fila">
+
+      <a class="marca" href="index.html" aria-label="Tecnología y Sociedad, ir al inicio">
+        <img src="img/logo.png" class="marca__logo" alt="" width="42" height="42">
+        <span class="marca__texto">Tecnología y Sociedad</span>
+      </a>
+
+      <div class="herramientas" role="group" aria-label="Herramientas de accesibilidad">
+        <span class="herramientas__titulo">Accesibilidad</span>
+        <button type="button" id="texto-menos" aria-label="Reducir tamaño de letra">A−</button>
+        <button type="button" id="texto-normal" aria-label="Tamaño de letra normal">A</button>
+        <button type="button" id="texto-mas" aria-label="Aumentar tamaño de letra">A+</button>
+        <button type="button" id="contraste" aria-pressed="false">◐ Contraste</button>
+      </div>
+
+      <button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+        ☰ Menú
+      </button>
+
+    </div>
+
+    <nav id="menu-principal" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sociedad.html">Sociedad</a></li>
+        <li><a href="competencias.html">Competencias</a></li>
+        <li><a href="ciberciudadania.html">Ciberciudadanía</a></li>
+        <li><a href="informacion.html">Información</a></li>
+        <li><a href="proteccion.html" aria-current="page">Protección</a></li>
+        <li><a href="ciberviolencia.html">Ciberviolencia</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+  <!-- PORTADA -->
+  <section class="portada" aria-labelledby="titulo-pagina">
+    <div class="contenedor portada__grid">
+
+      <div>
+        <p class="sobrelinea sobrelinea--clara">06 · Protección digital</p>
+
+        <h1 id="titulo-pagina">Protección digital, <em>diseño web</em> e <em>IA</em></h1>
+
+        <p class="bajada">
+          Cuidar nuestros datos, diseñar espacios digitales accesibles
+          y comprender los desafíos de la inteligencia artificial.
+        </p>
+
+        <div class="portada__acciones">
+          <a href="#seguridad" class="boton boton--principal">Comenzar a leer <span aria-hidden="true">→</span></a>
+          <a href="#ia" class="enlace-portada">Explorar la inteligencia artificial <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <p class="portada__nota">Magalí Gómez · 4.º año · Orientación Informática</p>
+      </div>
+
+      <div class="portada__figura">
+        <p class="sobrelinea sobrelinea--clara">
+          SEGURIDAD · INCLUSIÓN · RESPONSABILIDAD
+        </p>
+
+        <p class="portada__figura-titulo">
+          La tecnología debe ser segura, accesible y estar al servicio de las personas.
+        </p>
+
+        <p class="portada__figura-texto">
+          Proteger la información y utilizar las herramientas digitales
+          de manera consciente también forma parte de nuestra ciudadanía.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="contenedor contenido-principal">
+
+  <!-- ÍNDICE -->
+  <nav class="indice" aria-label="Secciones de esta página">
+    <div class="indice__titulo"><span aria-hidden="true">☷</span><span>En esta página</span></div>
+    <ul>
+      <li><a href="#seguridad">Seguridad informática</a></li>
+      <li><a href="#diseno">Diseño web</a></li>
+      <li><a href="#ia">Inteligencia artificial</a></li>
+    </ul>
+  </nav>
+
+  <!-- SEGURIDAD INFORMÁTICA -->
+  <section class="seccion" id="seguridad" aria-labelledby="seguridad-t">
+    <div class="contenedor">
+
+      <p class="sobrelinea">01 · PROTECCIÓN DE DATOS</p>
+      <h2 id="seguridad-t">Seguridad informática</h2>
+
+      <p>
+        También llamada ciberseguridad, es el área que busca proteger
+        los dispositivos, programas, redes e información frente a accesos
+        no autorizados, daños, robos o modificaciones indebidas.
+      </p>
+
+      <h3>Seguridad informática y seguridad de la información</h3>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">01</span>
+          <h3>Seguridad informática</h3>
+          <p>
+            Se concentra en proteger los sistemas, equipos, programas
+            y redes digitales.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">02</span>
+          <h3>Seguridad de la información</h3>
+          <p>
+            Es un concepto más amplio, porque protege la información
+            en cualquier formato, incluso cuando no se encuentra
+            en un dispositivo digital.
+          </p>
+        </article>
+
+      </div>
+
+      <h3>Los tres pilares de la seguridad</h3>
+
+      <p>
+        La seguridad de la información se apoya en tres principios
+        fundamentales:
+      </p>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">01</span>
+          <h3>Confidencialidad</h3>
+          <p>
+            Solo las personas autorizadas pueden acceder a la información.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">02</span>
+          <h3>Integridad</h3>
+          <p>
+            Los datos deben mantenerse correctos y no sufrir
+            modificaciones no autorizadas.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">03</span>
+          <h3>Disponibilidad</h3>
+          <p>
+            La información y los recursos deben estar accesibles
+            cuando se necesitan.
+          </p>
+        </article>
+
+      </div>
+
+      <figure class="imagen">
+        <img
+          src="img/triangulo-seguridad.svg"
+          width="640"
+          height="440"
+          alt="Un triángulo con la leyenda Información protegida en el centro. Sus vértices representan confidencialidad, integridad y disponibilidad."
+        >
+        <figcaption>
+          Los tres pilares de la seguridad de la información.
+        </figcaption>
+      </figure>
+
+      <h3>Activos que se deben proteger</h3>
+
+      <ul class="lista">
+        <li>
+          <strong>Información:</strong>
+          datos y contenidos que poseen valor para una persona u organización.
+        </li>
+        <li>
+          <strong>Software:</strong>
+          programas, archivos y bases de datos.
+        </li>
+        <li>
+          <strong>Hardware e infraestructura:</strong>
+          computadoras, servidores y dispositivos de almacenamiento.
+        </li>
+        <li>
+          <strong>Usuarios:</strong>
+          personas que utilizan los sistemas y gestionan la información.
+        </li>
+      </ul>
+
+      <h3>Amenazas principales</h3>
+
+      <div class="lista">
+        <ul>
+          <li>
+            <strong>Malware:</strong>
+            programas maliciosos, como virus, gusanos, troyanos y spyware.
+          </li>
+          <li>
+            <strong>Errores de programación:</strong>
+            fallas que pueden generar vulnerabilidades.
+          </li>
+          <li>
+            <strong>Accesos no autorizados:</strong>
+            intentos de ingresar a sistemas o cuentas sin permiso.
+          </li>
+          <li>
+            <strong>Errores humanos:</strong>
+            descuidos, contraseñas débiles o manejo inadecuado de información.
+          </li>
+          <li>
+            <strong>Fallos físicos y siniestros:</strong>
+            robos, incendios, inundaciones o problemas eléctricos.
+          </li>
+        </ul>
+      </div>
+
+      <h3>Medidas de prevención</h3>
+
+      <ul class="lista">
+        <li>Crear contraseñas robustas y diferentes para cada cuenta importante.</li>
+        <li>Activar la autenticación en dos pasos cuando esté disponible.</li>
+        <li>Mantener actualizados el sistema operativo y las aplicaciones.</li>
+        <li>Utilizar herramientas de seguridad confiables.</li>
+        <li>Realizar copias de seguridad de archivos importantes.</li>
+        <li>Configurar la privacidad de las cuentas y limitar los datos que se comparten.</li>
+        <li>Desconfiar de enlaces, archivos y mensajes inesperados.</li>
+      </ul>
+
+      <h3>Video sobre ciberseguridad</h3>
+
+      <div class="video-responsive">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/bcIj7QhDFS4?rel=0"
+          title="¿Qué es la ciberseguridad y por qué es importante?"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <p>
+        <a
+          href="https://www.youtube.com/watch?v=bcIj7QhDFS4"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver el video original en YouTube
+          <span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+        </a>
+      </p>
+
+      <aside class="nota">
+        <strong>RECORDÁ</strong>
+        <p>
+          La seguridad no depende solamente de los programas que utilizamos.
+          Nuestros hábitos y decisiones también son fundamentales para
+          proteger la información.
+        </p>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- DISEÑO WEB -->
+  <section class="seccion" id="diseno" aria-labelledby="diseno-t">
+    <div class="contenedor">
+
+      <p class="sobrelinea">02 · DISEÑO E INCLUSIÓN</p>
+      <h2 id="diseno-t">Diseño web</h2>
+
+      <p>
+        Es el proceso de planificar y organizar los elementos visuales y
+        estructurales de un sitio de Internet. Busca que la página sea
+        atractiva, clara, accesible y fácil de utilizar.
+      </p>
+
+      <h3>Elementos clave</h3>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">01</span>
+          <h3>Estructura y navegación</h3>
+          <p>
+            Organiza los contenidos y facilita el recorrido entre las secciones.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">02</span>
+          <h3>Apariencia visual</h3>
+          <p>
+            Incluye colores, tipografías, imágenes y estilo general.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">03</span>
+          <h3>Diseño adaptable</h3>
+          <p>
+            Permite que el sitio se vea y funcione correctamente
+            en celulares, tabletas y computadoras.
+          </p>
+        </article>
+
+      </div>
+
+      <h3>Diseño web y desarrollo web</h3>
+
+      <div class="tabla-scroll">
+        <table>
+          <caption>Diferencias entre diseño y desarrollo web</caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Disciplina</th>
+              <th scope="col">Se ocupa de…</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">Diseño web</th>
+              <td>
+                La presentación visual, la distribución de los elementos
+                y la experiencia de navegación.
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row">Desarrollo web</th>
+              <td>
+                Construir técnicamente el sitio mediante herramientas
+                y lenguajes como HTML, CSS y JavaScript.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Pilares de un buen diseño web</h3>
+
+      <div class="acordeones">
+
+        <details>
+          <summary>Experiencia del usuario (UX/UI)</summary>
+          <p>
+            La navegación debe ser intuitiva, los menús claros y los elementos
+            importantes fáciles de encontrar.
+          </p>
+        </details>
+
+        <details>
+          <summary>Rendimiento y velocidad</summary>
+          <p>
+            Las imágenes y los recursos deben estar optimizados para que
+            el sitio cargue con rapidez.
+          </p>
+        </details>
+
+        <details>
+          <summary>Contenido y objetivos claros</summary>
+          <p>
+            Los títulos deben mostrar la jerarquía de la información y las
+            acciones importantes, como contactar o registrarse, deben ser
+            fáciles de identificar.
+          </p>
+        </details>
+
+        <details>
+          <summary>Buscadores y seguridad</summary>
+          <p>
+            Una estructura ordenada ayuda a los buscadores a comprender
+            el sitio. El uso de HTTPS contribuye a proteger la comunicación
+            entre el navegador y el sitio.
+          </p>
+        </details>
+
+        <details open>
+          <summary>Accesibilidad e inclusión</summary>
+          <p>
+            Un sitio accesible debe poder ser utilizado por personas con
+            distintas capacidades. Para favorecerlo, conviene incluir textos
+            alternativos en imágenes, buen contraste, tipografías legibles,
+            navegación mediante teclado y contenidos comprensibles.
+            También es importante evitar diseños engañosos que confundan
+            o presionen al usuario.
+          </p>
+        </details>
+
+      </div>
+
+      <aside class="nota">
+        <strong>PARA REFLEXIONAR</strong>
+        <p>
+          Un buen diseño web no consiste solamente en que una página se vea
+          bien. También debe permitir que distintas personas puedan acceder
+          a la información y utilizarla sin barreras.
+        </p>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- INTELIGENCIA ARTIFICIAL -->
+  <section class="seccion" id="ia" aria-labelledby="ia-t">
+    <div class="contenedor">
+
+      <p class="sobrelinea">03 · TECNOLOGÍA Y FUTURO</p>
+      <h2 id="ia-t">Inteligencia artificial (IA)</h2>
+
+      <p>
+        Es un campo de la informática que desarrolla sistemas capaces de
+        realizar tareas que normalmente requieren capacidades humanas,
+        como reconocer patrones, procesar lenguaje, analizar datos,
+        generar contenidos y apoyar la toma de decisiones.
+      </p>
+
+      <p>
+        En programación, las herramientas de IA pueden ayudar a explicar código,
+        sugerir soluciones, detectar posibles errores y generar fragmentos de
+        programas. Sin embargo, sus resultados deben revisarse y probarse:
+        pueden contener errores, información incorrecta o problemas de seguridad.
+      </p>
+
+      <h3>Relación entre IA y programación</h3>
+
+      <p>
+        La IA puede modificar el proceso de desarrollo de software al automatizar
+        algunas tareas y ofrecer asistencia durante la escritura y revisión del
+        código. Esto no elimina la necesidad de conocimientos humanos:
+        comprender el problema, diseñar soluciones, evaluar resultados,
+        tomar decisiones y asumir responsabilidades siguen siendo habilidades importantes.
+      </p>
+
+      <h3>Desafíos éticos</h3>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">01</span>
+          <h3>Privacidad</h3>
+          <p>
+            Protección de los datos utilizados por los sistemas.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">02</span>
+          <h3>Sesgos</h3>
+          <p>
+            Pueden producir resultados injustos o discriminatorios.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">03</span>
+          <h3>Transparencia</h3>
+          <p>
+            Comprender cómo se generan las respuestas y recomendaciones.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">04</span>
+          <h3>Derechos de autor</h3>
+          <p>
+            Uso de contenidos para entrenar o generar materiales.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="tarjeta__num">05</span>
+          <h3>Responsabilidad</h3>
+          <p>
+            Asumir las consecuencias de errores y decisiones tomadas
+            con ayuda de IA.
+          </p>
+        </article>
+
+      </div>
+
+      <section class="conclusion" aria-labelledby="concl">
+        <p class="sobrelinea">IDEA CENTRAL</p>
+        <h3 id="concl">En síntesis</h3>
+        <p>
+          Proteger nuestros datos, diseñar para todas las personas y usar
+          la IA con criterio son parte de una misma responsabilidad digital.
+        </p>
+      </section>
+
+    </div>
+  </section>
+
+  </div>
+
+  <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+  <nav class="pager contenedor" aria-label="Navegación entre páginas">
+    <a href="informacion.html" rel="prev" class="pager__siguiente">
+      <span aria-hidden="true">←</span>
+      Página anterior: Información y comunicación
+    </a>
+    <a href="ciberviolencia.html" rel="next" class="pager__siguiente">
+      Ciberviolencia
+      <span aria-hidden="true">→</span>
+    </a>
+  </nav>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__contenido">
+    <div class="pie__marca">
+      <a href="index.html" class="marca marca--pie">
+        <img src="img/logo.png" alt="" class="marca__logo" width="42" height="42">
+        <span class="marca__texto">Tecnología y Sociedad</span>
+      </a>
+      <p>Magalí Gómez de 4.º año de secundaria · Orientación Informática</p>
+    </div>
+    <div class="pie__enlaces">
+      <a href="#contenido">Volver al inicio</a>
+      <a href="conclusiones.html">Referencias</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
